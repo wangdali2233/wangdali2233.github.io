@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"wangdali2233.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026-12-02 · 技术信息聚合">
+<meta property="og:url" content="https://wangdali2233.github.io/tech/2026/12/02">
+<meta property="og:site_name" content="每日信息">
+<meta property="og:description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-01T23:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-12T09:51:17.257Z">
+<meta property="article:author" content="wangdali2233">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="infra">
+<meta property="article:tag" content="security">
+<meta property="article:tag" content="oss">
+<meta property="article:tag" content="llm">
+<meta property="article:tag" content="release">
+<meta property="article:tag" content="science">
+<meta property="article:tag" content="essay">
+<meta property="article:tag" content="linux">
+<meta property="article:tag" content="python">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://wangdali2233.github.io/tech/2026/12/02">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":"","permalink":"https://wangdali2233.github.io/tech/2026/12/02","path":"/tech/2026/12/02.html","title":"2026-12-02 · 技术信息聚合"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2026-12-02 · 技术信息聚合 | 每日信息</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="每日信息" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">每日信息</p>
+      <i class="logo-line"></i>
+    </a>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-技术"><a href="/categories/tech/" rel="section"><i class="fa fa-microchip fa-fw"></i>技术</a></li><li class="menu-item menu-item-财经"><a href="/categories/finance/" rel="section"><i class="fa fa-line-chart fa-fw"></i>财经</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E6%97%A5%E8%A6%81%E7%82%B9"><span class="nav-text">今日要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AI-%E6%A8%A1%E5%9E%8B"><span class="nav-text">AI &#x2F; 模型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Amazon-Ergo-A-fast-cost-effective-open-weights-model-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Amazon Ergo: A fast, cost-effective open-weights model · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Initial-Assessment-of-Anthropic%E2%80%99s-Findings-on-Lattice-Cryptography-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Initial Assessment of Anthropic’s Findings on Lattice Cryptography · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#CrowdGPT-%E2%80%93-A-Collaboratively-Trained-AI-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">CrowdGPT – A Collaboratively Trained AI · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Claude-5-minute-prompt-cache-vs-GPT-30-minute-cache-the-cost-of-pauses-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BC%80%E6%BA%90-%E5%B7%A5%E5%85%B7"><span class="nav-text">开源 &#x2F; 工具</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Hetzner-Inference-API-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Hetzner Inference API · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Ty-1-0-Fast-Python-type-checker-and-language-server-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Ty 1.0: Fast Python type checker and language server · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#C-needs-to-catch-up-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">C++ needs to catch up · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lattices-pdf-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf] · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Clairic-and-Clairic-flash-are-now-open-weight-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Clairic and Clairic-flash are now open-weight · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD"><span class="nav-text">基础设施</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Usb2shell-Root-on-Linux-from-a-USB-Plug-In-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Usb2shell: Root on Linux from a USB Plug-In · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Backblaze-sending-the-names-of-files-on-B2-to-an-ad-tracker-again-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Backblaze sending the names of files on B2 to an ad tracker again · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%95%BF%E6%96%87-%E8%A7%82%E7%82%B9"><span class="nav-text">长文 &#x2F; 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Advent-of-Code-2026-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Advent of Code 2026 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Goals-don%E2%80%99t-work-Rely-on-your-values-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Goals don’t work. Rely on your values · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Writing-a-paper-is-no-longer-a-signal-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Writing a paper is no longer a signal · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Advent-of-Puzzles-%E2%80%93-An-advent-calendar-with-25-logic-puzzles-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Advent of Puzzles – An advent calendar with 25 logic puzzles · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Micromorts-%E2%80%93-visualizing-your-chances-of-dying-doing-everyday-activities-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Micromorts – visualizing your chances of dying doing everyday activities · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%85%B6%E4%BB%96"><span class="nav-text">其他</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Anthropic-suspended-us-in-the-busiest-week-of-the-year-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Anthropic suspended us in the busiest week of the year · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Cryptopocalypse-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Cryptopocalypse · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Michael-Caine-has-died-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Michael Caine has died · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Bob%E2%80%99s-Company-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Bob’s Company · 讨论</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">wangdali2233</p>
+  <div class="site-description" itemprop="description">技术信息聚合 · 财经，每天更新</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">152</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">35</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://github.com/wangdali2233" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wangdali2233" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://wangdali2233.github.io/tech/2026/12/02">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="wangdali2233">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="每日信息">
+      <meta itemprop="description" content="技术信息聚合 · 财经，每天更新">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2026-12-02 · 技术信息聚合 | 每日信息">
+      <meta itemprop="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2026-12-02 · 技术信息聚合
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-12-02 07:00  " itemprop="dateCreated datePublished" datetime="2026-12-02T07:00:00+08:00">2026-12-02 07:00</time>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">今日 20 条 · 1 个源 · AI / 模型、开源 / 工具、基础设施</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>本期收录 20 条，来自 1 个源，覆盖 12-01 07:00 → 12-02 07:00。</p>
+<h2 id="今日要点"><a href="#今日要点" class="headerlink" title="今日要点"></a>今日要点</h2><ol>
+<li><a target="_blank" rel="noopener" href="https://www.aboutamazon.com/amazon-ergo">Amazon Ergo: A fast, cost-effective open-weights model</a></li>
+<li><a target="_blank" rel="noopener" href="https://adventofcode.com/2026">Advent of Code 2026</a></li>
+<li><a target="_blank" rel="noopener" href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">Anthropic suspended us in the busiest week of the year</a></li>
+</ol>
+<span id="more"></span>
+
+<h2 id="AI-模型"><a href="#AI-模型" class="headerlink" title="AI &#x2F; 模型"></a>AI &#x2F; 模型</h2><h3 id="Amazon-Ergo-A-fast-cost-effective-open-weights-model-·-讨论"><a href="#Amazon-Ergo-A-fast-cost-effective-open-weights-model-·-讨论" class="headerlink" title="Amazon Ergo: A fast, cost-effective open-weights model · 讨论"></a><a target="_blank" rel="noopener" href="https://www.aboutamazon.com/amazon-ergo">Amazon Ergo: A fast, cost-effective open-weights model</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50718402">讨论</a></h3><p>768 分 · 330 条评论 · aboutamazon.com · Hacker News</p>
+<p>Amazon发布面向软件工程和智能体工作流的快速、低成本开放权重模型。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="Initial-Assessment-of-Anthropic’s-Findings-on-Lattice-Cryptography-·-讨论"><a href="#Initial-Assessment-of-Anthropic’s-Findings-on-Lattice-Cryptography-·-讨论" class="headerlink" title="Initial Assessment of Anthropic’s Findings on Lattice Cryptography · 讨论"></a><a target="_blank" rel="noopener" href="https://cirg.org/statements/1/">Initial Assessment of Anthropic’s Findings on Lattice Cryptography</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50707834">讨论</a></h3><p>799 分 · 435 条评论 · cirg.org · Hacker News</p>
+<p>Anthropic分享格子密码学研究，称对某些模组格问题存在量子准多项式时间攻击算法。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="CrowdGPT-–-A-Collaboratively-Trained-AI-·-讨论"><a href="#CrowdGPT-–-A-Collaboratively-Trained-AI-·-讨论" class="headerlink" title="CrowdGPT – A Collaboratively Trained AI · 讨论"></a><a target="_blank" rel="noopener" href="https://www.crowdgpt.net/">CrowdGPT – A Collaboratively Trained AI</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50705136">讨论</a></h3><p>584 分 · 234 条评论 · crowdgpt.net · Hacker News</p>
+<p>CrowdGPT利用志愿者消费级GPU共同训练开放AI模型，数据来自公开HuggingFace数据集。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="Claude-5-minute-prompt-cache-vs-GPT-30-minute-cache-the-cost-of-pauses-·-讨论"><a href="#Claude-5-minute-prompt-cache-vs-GPT-30-minute-cache-the-cost-of-pauses-·-讨论" class="headerlink" title="Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses · 讨论"></a><a target="_blank" rel="noopener" href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50717029">讨论</a></h3><p>309 分 · 134 条评论 · requesty.ai · Hacker News</p>
+<p>Claude默认5分钟提示词缓存导致开发者短暂休息时重建成本高，远高于GPT的30分钟缓存。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h2 id="开源-工具"><a href="#开源-工具" class="headerlink" title="开源 &#x2F; 工具"></a>开源 &#x2F; 工具</h2><h3 id="Hetzner-Inference-API-·-讨论"><a href="#Hetzner-Inference-API-·-讨论" class="headerlink" title="Hetzner Inference API · 讨论"></a><a target="_blank" rel="noopener" href="https://www.hetzner.com/ai/inference-api/">Hetzner Inference API</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50712416">讨论</a></h3><p>526 分 · 174 条评论 · hetzner.com · Hacker News</p>
+<p>Hetzner推理API在自有数据中心运行模型，支持OpenAI和Anthropic接口，按百万token计费。</p>
+<p><code>#oss</code> <code>#release</code></p>
+<h3 id="Ty-1-0-Fast-Python-type-checker-and-language-server-·-讨论"><a href="#Ty-1-0-Fast-Python-type-checker-and-language-server-·-讨论" class="headerlink" title="Ty 1.0: Fast Python type checker and language server · 讨论"></a><a target="_blank" rel="noopener" href="https://astral.sh/blog/ty-1.0">Ty 1.0: Fast Python type checker and language server</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50717444">讨论</a></h3><p>359 分 · 91 条评论 · astral.sh · Hacker News</p>
+<p>Astral发布用Rust编写的Python类型检查器ty 1.0，现已在OpenAI大规模部署并显著提升性能。</p>
+<p><code>#python</code> <code>#release</code></p>
+<h3 id="C-needs-to-catch-up-·-讨论"><a href="#C-needs-to-catch-up-·-讨论" class="headerlink" title="C++ needs to catch up · 讨论"></a><a target="_blank" rel="noopener" href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast">C++ needs to catch up</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50712143">讨论</a></h3><p>301 分 · 316 条评论 · vinniefalco.com · Hacker News</p>
+<p>C++资深开发者因生态进度滞后，在构建AI运行时Runvil时转而使用Rust。</p>
+<h3 id="Galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lattices-pdf-·-讨论"><a href="#Galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lattices-pdf-·-讨论" class="headerlink" title="Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf] · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50707904">讨论</a></h3><p>311 分 · 162 条评论 · github.com · Hacker News</p>
+<p>标题涉及积分格与模组格的量子准多项式算法，正文缺失无法补充事实。</p>
+<p><code>#science</code></p>
+<h3 id="Clairic-and-Clairic-flash-are-now-open-weight-·-讨论"><a href="#Clairic-and-Clairic-flash-are-now-open-weight-·-讨论" class="headerlink" title="Clairic and Clairic-flash are now open-weight · 讨论"></a><a target="_blank" rel="noopener" href="https://blog.cloudflare.com/open-clairic/">Clairic and Clairic-flash are now open-weight</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50710269">讨论</a></h3><p>295 分 · 60 条评论 · blog.cloudflare.com · Hacker News</p>
+<p>Cloudflare的Clairic和Clairic-flash模型已开放权重，并在Workers AI和Hugging Face提供。</p>
+<p><code>#oss</code> <code>#release</code></p>
+<h2 id="基础设施"><a href="#基础设施" class="headerlink" title="基础设施"></a>基础设施</h2><h3 id="Usb2shell-Root-on-Linux-from-a-USB-Plug-In-·-讨论"><a href="#Usb2shell-Root-on-Linux-from-a-USB-Plug-In-·-讨论" class="headerlink" title="Usb2shell: Root on Linux from a USB Plug-In · 讨论"></a><a target="_blank" rel="noopener" href="https://usb2shell.com/">Usb2shell: Root on Linux from a USB Plug-In</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50706614">讨论</a></h3><p>363 分 · 172 条评论 · usb2shell.com · Hacker News</p>
+<p>usb2shell是通过插入精心构造USB设备触发的Linux本地提权漏洞，无需用户交互。</p>
+<p><code>#linux</code> <code>#security</code></p>
+<h3 id="Backblaze-sending-the-names-of-files-on-B2-to-an-ad-tracker-again-·-讨论"><a href="#Backblaze-sending-the-names-of-files-on-B2-to-an-ad-tracker-again-·-讨论" class="headerlink" title="Backblaze sending the names of files on B2 to an ad tracker again · 讨论"></a><a target="_blank" rel="noopener" href="https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b">Backblaze sending the names of files on B2 to an ad tracker again</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50717723">讨论</a></h3><p>256 分 · 53 条评论 · bsky.app · Hacker News</p>
+<p>标题称Backblaze再次将B2文件名发送给广告追踪器，正文缺失无法补充事实。</p>
+<p><code>#infra</code> <code>#security</code></p>
+<h2 id="长文-观点"><a href="#长文-观点" class="headerlink" title="长文 &#x2F; 观点"></a>长文 &#x2F; 观点</h2><h3 id="Advent-of-Code-2026-·-讨论"><a href="#Advent-of-Code-2026-·-讨论" class="headerlink" title="Advent of Code 2026 · 讨论"></a><a target="_blank" rel="noopener" href="https://adventofcode.com/2026">Advent of Code 2026</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50714945">讨论</a></h3><p>742 分 · 4 条评论 · adventofcode.com · Hacker News</p>
+<p>标题为Advent of Code 2026，正文为乱码字符，无可提取事实。</p>
+<p><code>#essay</code></p>
+<p>另见：<a target="_blank" rel="noopener" href="https://adventofcode.com/">Advent of Code 2026</a></p>
+<h3 id="Goals-don’t-work-Rely-on-your-values-·-讨论"><a href="#Goals-don’t-work-Rely-on-your-values-·-讨论" class="headerlink" title="Goals don’t work. Rely on your values · 讨论"></a><a target="_blank" rel="noopener" href="https://adam.ci/train/goals-do-not-work/">Goals don’t work. Rely on your values</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50713342">讨论</a></h3><p>386 分 · 153 条评论 · adam.ci · Hacker News</p>
+<p>作者认为目标本身不等于达成，主张依据价值观而非目标来规划生活与工作。</p>
+<p><code>#essay</code></p>
+<h3 id="Writing-a-paper-is-no-longer-a-signal-·-讨论"><a href="#Writing-a-paper-is-no-longer-a-signal-·-讨论" class="headerlink" title="Writing a paper is no longer a signal · 讨论"></a><a target="_blank" rel="noopener" href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/">Writing a paper is no longer a signal</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50706635">讨论</a></h3><p>374 分 · 300 条评论 · lemire.me · Hacker News</p>
+<p>AI可轻松生成学术论文，使写作不再是高能力信号，学术出版流程正被颠覆。</p>
+<p><code>#essay</code></p>
+<h3 id="Advent-of-Puzzles-–-An-advent-calendar-with-25-logic-puzzles-·-讨论"><a href="#Advent-of-Puzzles-–-An-advent-calendar-with-25-logic-puzzles-·-讨论" class="headerlink" title="Advent of Puzzles – An advent calendar with 25 logic puzzles · 讨论"></a><a target="_blank" rel="noopener" href="https://adventofpuzzles.io/">Advent of Puzzles – An advent calendar with 25 logic puzzles</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50708657">讨论</a></h3><p>369 分 · 93 条评论 · adventofpuzzles.io · Hacker News</p>
+<p>Advent of Puzzles提供12月1日至25日的每日交互式逻辑谜题，共25道。</p>
+<p><code>#essay</code></p>
+<h3 id="Micromorts-–-visualizing-your-chances-of-dying-doing-everyday-activities-·-讨论"><a href="#Micromorts-–-visualizing-your-chances-of-dying-doing-everyday-activities-·-讨论" class="headerlink" title="Micromorts – visualizing your chances of dying doing everyday activities · 讨论"></a><a target="_blank" rel="noopener" href="https://hugo0.com/micromorts">Micromorts – visualizing your chances of dying doing everyday activities</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50715275">讨论</a></h3><p>284 分 · 151 条评论 · hugo0.com · Hacker News</p>
+<p>Micromorts以百万分之一死亡概率可视化日常活动风险，并提供90%置信区间和来源。</p>
+<p><code>#essay</code></p>
+<h2 id="其他"><a href="#其他" class="headerlink" title="其他"></a>其他</h2><h3 id="Anthropic-suspended-us-in-the-busiest-week-of-the-year-·-讨论"><a href="#Anthropic-suspended-us-in-the-busiest-week-of-the-year-·-讨论" class="headerlink" title="Anthropic suspended us in the busiest week of the year · 讨论"></a><a target="_blank" rel="noopener" href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">Anthropic suspended us in the busiest week of the year</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50716345">讨论</a></h3><p>429 分 · 317 条评论 · weli.dev · Hacker News</p>
+<p>Anthropic在旺季无通知暂停该AI支持代理的Claude模型访问，并指控其测试套件涉嫌蒸馏。</p>
+<h3 id="Cryptopocalypse-·-讨论"><a href="#Cryptopocalypse-·-讨论" class="headerlink" title="Cryptopocalypse · 讨论"></a><a target="_blank" rel="noopener" href="https://www.argmin.net/p/cryptopocalypse">Cryptopocalypse</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50716305">讨论</a></h3><p>427 分 · 246 条评论 · argmin.net · Hacker News</p>
+<p>文章介绍Shor算法及量子计算对RSA等加密的潜在威胁，并批评量子计算恐吓。</p>
+<h3 id="Michael-Caine-has-died-·-讨论"><a href="#Michael-Caine-has-died-·-讨论" class="headerlink" title="Michael Caine has died · 讨论"></a><a target="_blank" rel="noopener" href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/">Michael Caine has died</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50717648">讨论</a></h3><p>407 分 · 155 条评论 · deadline.com · Hacker News</p>
+<p>奥斯卡获奖演员Michael Caine去世，享年93岁。</p>
+<p>另见：<a target="_blank" rel="noopener" href="https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html">Michael Caine has died</a></p>
+<h3 id="Bob’s-Company-·-讨论"><a href="#Bob’s-Company-·-讨论" class="headerlink" title="Bob’s Company · 讨论"></a><a target="_blank" rel="noopener" href="https://lucumr.pocoo.org/2026/11/28/bob/">Bob’s Company</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50712373">讨论</a></h3><p>482 分 · 282 条评论 · lucumr.pocoo.org · Hacker News</p>
+<p>Bob经营小型软件公司27年，因AI辅助开发后人均收入低，决定只保留三名工程师。</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/ai/" rel="tag"># ai</a>
+              <a href="/tags/infra/" rel="tag"># infra</a>
+              <a href="/tags/security/" rel="tag"># security</a>
+              <a href="/tags/oss/" rel="tag"># oss</a>
+              <a href="/tags/llm/" rel="tag"># llm</a>
+              <a href="/tags/release/" rel="tag"># release</a>
+              <a href="/tags/science/" rel="tag"># science</a>
+              <a href="/tags/essay/" rel="tag"># essay</a>
+              <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/python/" rel="tag"># python</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/02-morning" rel="prev" title="2026-12-02 · 财经早报">
+                  <i class="fa fa-angle-left"></i> 2026-12-02 · 财经早报
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/02-evening" rel="next" title="2026-12-02 · 财经晚报">
+                  2026-12-02 · 财经晚报 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">内容版权归原作者，此处仅聚合标题与链接</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>

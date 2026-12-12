@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"wangdali2233.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="今日 18 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026-11-29 · 技术信息聚合">
+<meta property="og:url" content="https://wangdali2233.github.io/tech/2026/11/29">
+<meta property="og:site_name" content="每日信息">
+<meta property="og:description" content="今日 18 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-11-28T23:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-12T09:51:17.256Z">
+<meta property="article:author" content="wangdali2233">
+<meta property="article:tag" content="policy">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="hardware">
+<meta property="article:tag" content="infra">
+<meta property="article:tag" content="security">
+<meta property="article:tag" content="oss">
+<meta property="article:tag" content="llm">
+<meta property="article:tag" content="essay">
+<meta property="article:tag" content="agents">
+<meta property="article:tag" content="linux">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://wangdali2233.github.io/tech/2026/11/29">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":"","permalink":"https://wangdali2233.github.io/tech/2026/11/29","path":"/tech/2026/11/29.html","title":"2026-11-29 · 技术信息聚合"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2026-11-29 · 技术信息聚合 | 每日信息</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="每日信息" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">每日信息</p>
+      <i class="logo-line"></i>
+    </a>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-技术"><a href="/categories/tech/" rel="section"><i class="fa fa-microchip fa-fw"></i>技术</a></li><li class="menu-item menu-item-财经"><a href="/categories/finance/" rel="section"><i class="fa fa-line-chart fa-fw"></i>财经</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E6%97%A5%E8%A6%81%E7%82%B9"><span class="nav-text">今日要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AI-%E6%A8%A1%E5%9E%8B"><span class="nav-text">AI &#x2F; 模型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Does-Task-Framing-Change-How-Claude-Code-Works-A-Preliminary-Study-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Does Task Framing Change How Claude Code Works? A Preliminary Study · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Silently-degrading-the-model%E2%80%99s-capabilities-is-sabotage-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Silently degrading the model’s capabilities is sabotage · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#GGUF-LLM-Models-with-Hidden-Malware-on-Hugging-Face-Reached-2400-Victims-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Google%E2%80%99s-DeepCrossAttention-achieves-comparable-model-quality-up-to-3x-faster-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Google’s DeepCrossAttention achieves comparable model quality up to 3x faster · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Woman-evicted-after-landlord%E2%80%99s-AI-assistant-told-her-she-could-delay-rent-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Woman evicted after landlord’s AI assistant told her she could delay rent · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Why-stop-at-Emacs-Native-apps-you-or-an-AI-reprogram-in-Clojure-while-they-run-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Prospero-Bloat-free-native-AI-coding-harness-with-ImGui-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Prospero: Bloat-free, native AI coding harness with ImGui · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BC%80%E6%BA%90-%E5%B7%A5%E5%85%B7"><span class="nav-text">开源 &#x2F; 工具</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Source-Control-from-Hell-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Source Control from Hell · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD"><span class="nav-text">基础设施</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Unkernel-Real-Linux-kernel-compiled-to-WebAssembly-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Unkernel: Real Linux kernel, compiled to WebAssembly · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Tabernetes-A-Kubernetes-cluster-whose-nodes-are-browser-tabs-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Tabernetes: A Kubernetes cluster whose nodes are browser tabs · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Google-will-soon-share-Android-developers%E2%80%99-addresses-publicly-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Google will soon share Android developers’ addresses publicly · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#The-AT-T-Unix-PC-3B1-VM-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">The AT&amp;T Unix PC (3B1) VM · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%95%BF%E6%96%87-%E8%A7%82%E7%82%B9"><span class="nav-text">长文 &#x2F; 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#I-am-scared-Careless-People-%E2%80%93-Sarah-Wynn-Williams-on-living-under-a-gag-order-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">I am scared: Careless People – Sarah Wynn-Williams on living under a gag order · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#The-race-is-not-inevitable-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">The race is not inevitable · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%85%B6%E4%BB%96"><span class="nav-text">其他</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Farewell-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Farewell · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Audible-removes-download-option-for-purchased-audiobooks-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Audible removes download option for purchased audiobooks · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Michael-Nielsen-took-down-his-book-on-neural-nets-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Michael Nielsen took down his book on neural nets · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Moratorium-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Moratorium · 讨论</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">wangdali2233</p>
+  <div class="site-description" itemprop="description">技术信息聚合 · 财经，每天更新</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">152</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">35</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://github.com/wangdali2233" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wangdali2233" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://wangdali2233.github.io/tech/2026/11/29">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="wangdali2233">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="每日信息">
+      <meta itemprop="description" content="技术信息聚合 · 财经，每天更新">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2026-11-29 · 技术信息聚合 | 每日信息">
+      <meta itemprop="description" content="今日 18 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2026-11-29 · 技术信息聚合
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-11-29 07:00  " itemprop="dateCreated datePublished" datetime="2026-11-29T07:00:00+08:00">2026-11-29 07:00</time>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">今日 18 条 · 1 个源 · AI / 模型、开源 / 工具、基础设施</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>本期收录 18 条，来自 1 个源，覆盖 11-28 07:00 → 11-29 07:00。</p>
+<h2 id="今日要点"><a href="#今日要点" class="headerlink" title="今日要点"></a>今日要点</h2><ol>
+<li><a target="_blank" rel="noopener" href="https://github.com/p-e-w/heretic/issues/601">Farewell</a></li>
+<li><a target="_blank" rel="noopener" href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">Audible removes download option for purchased audiobooks</a></li>
+<li><a target="_blank" rel="noopener" href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a></li>
+</ol>
+<span id="more"></span>
+
+<h2 id="AI-模型"><a href="#AI-模型" class="headerlink" title="AI &#x2F; 模型"></a>AI &#x2F; 模型</h2><h3 id="Does-Task-Framing-Change-How-Claude-Code-Works-A-Preliminary-Study-·-讨论"><a href="#Does-Task-Framing-Change-How-Claude-Code-Works-A-Preliminary-Study-·-讨论" class="headerlink" title="Does Task Framing Change How Claude Code Works? A Preliminary Study · 讨论"></a><a target="_blank" rel="noopener" href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50676390">讨论</a></h3><p>878 分 · 327 条评论 · xinyadu.github.io · Hacker News</p>
+<p>初步实验发现不同任务描述会让Claude Code多花轮次、内核任务耗时更长。</p>
+<p><code>#ai</code> <code>#llm</code> <code>#agents</code></p>
+<h3 id="Silently-degrading-the-model’s-capabilities-is-sabotage-·-讨论"><a href="#Silently-degrading-the-model’s-capabilities-is-sabotage-·-讨论" class="headerlink" title="Silently degrading the model’s capabilities is sabotage · 讨论"></a><a target="_blank" rel="noopener" href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">Silently degrading the model’s capabilities is sabotage</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50678901">讨论</a></h3><p>537 分 · 206 条评论 · twitter.com · Hacker News</p>
+<p>Tim Sweeney称在竞争性开发任务上悄悄削弱模型能力即属蓄意破坏。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="GGUF-LLM-Models-with-Hidden-Malware-on-Hugging-Face-Reached-2400-Victims-·-讨论"><a href="#GGUF-LLM-Models-with-Hidden-Malware-on-Hugging-Face-Reached-2400-Victims-·-讨论" class="headerlink" title="GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims · 讨论"></a><a target="_blank" rel="noopener" href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50676752">讨论</a></h3><p>242 分 · 76 条评论 · malspark.com · Hacker News</p>
+<p>Hugging Face上5个恶意GGUF模型借聊天模板投毒，下载量达2428次。</p>
+<p><code>#ai</code> <code>#llm</code> <code>#security</code></p>
+<h3 id="Google’s-DeepCrossAttention-achieves-comparable-model-quality-up-to-3x-faster-·-讨论"><a href="#Google’s-DeepCrossAttention-achieves-comparable-model-quality-up-to-3x-faster-·-讨论" class="headerlink" title="Google’s DeepCrossAttention achieves comparable model quality up to 3x faster · 讨论"></a><a target="_blank" rel="noopener" href="https://research.google/blog/supercharging-transformer-residual-connections/">Google’s DeepCrossAttention achieves comparable model quality up to 3x faster</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50672565">讨论</a></h3><p>588 分 · 202 条评论 · research.google · Hacker News</p>
+<p>Google提出DeepCrossAttention架构，同等质量下训练速度最高提升3倍。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="Woman-evicted-after-landlord’s-AI-assistant-told-her-she-could-delay-rent-·-讨论"><a href="#Woman-evicted-after-landlord’s-AI-assistant-told-her-she-could-delay-rent-·-讨论" class="headerlink" title="Woman evicted after landlord’s AI assistant told her she could delay rent · 讨论"></a><a target="_blank" rel="noopener" href="https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai">Woman evicted after landlord’s AI assistant told her she could delay rent</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50673521">讨论</a></h3><p>218 分 · 178 条评论 · drmahfouz.substack.com · Hacker News</p>
+<p>房东的AI助手告知租客可延付房租，租客随后仍被驱逐。</p>
+<p><code>#ai</code> <code>#security</code> <code>#policy</code></p>
+<h3 id="Why-stop-at-Emacs-Native-apps-you-or-an-AI-reprogram-in-Clojure-while-they-run-·-讨论"><a href="#Why-stop-at-Emacs-Native-apps-you-or-an-AI-reprogram-in-Clojure-while-they-run-·-讨论" class="headerlink" title="Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/RiccardoSottini/AffrescoUI">Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50677861">讨论</a></h3><p>88 分 · 72 条评论 · github.com · Hacker News</p>
+<p>介绍可在运行时用Clojure重编程的原生应用思路。</p>
+<p><code>#ai</code> <code>#llm</code> <code>#policy</code></p>
+<h3 id="Prospero-Bloat-free-native-AI-coding-harness-with-ImGui-·-讨论"><a href="#Prospero-Bloat-free-native-AI-coding-harness-with-ImGui-·-讨论" class="headerlink" title="Prospero: Bloat-free, native AI coding harness with ImGui · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/skeeto/prospero">Prospero: Bloat-free, native AI coding harness with ImGui</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50671275">讨论</a></h3><p>86 分 · 37 条评论 · github.com · Hacker News</p>
+<p>基于ImGui的轻量原生AI编程工具Prospero。</p>
+<p><code>#ai</code> <code>#llm</code> <code>#infra</code></p>
+<h2 id="开源-工具"><a href="#开源-工具" class="headerlink" title="开源 &#x2F; 工具"></a>开源 &#x2F; 工具</h2><h3 id="Source-Control-from-Hell-·-讨论"><a href="#Source-Control-from-Hell-·-讨论" class="headerlink" title="Source Control from Hell · 讨论"></a><a target="_blank" rel="noopener" href="https://frantic.im/git/">Source Control from Hell</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50672142">讨论</a></h3><p>100 分 · 80 条评论 · frantic.im · Hacker News</p>
+<p>作者回忆旧公司靠共享文件夹和工单手工合并代码的混乱版本管理。</p>
+<p><code>#oss</code> <code>#release</code> <code>#security</code></p>
+<h2 id="基础设施"><a href="#基础设施" class="headerlink" title="基础设施"></a>基础设施</h2><h3 id="Unkernel-Real-Linux-kernel-compiled-to-WebAssembly-·-讨论"><a href="#Unkernel-Real-Linux-kernel-compiled-to-WebAssembly-·-讨论" class="headerlink" title="Unkernel: Real Linux kernel, compiled to WebAssembly · 讨论"></a><a target="_blank" rel="noopener" href="https://unkernel.dev/">Unkernel: Real Linux kernel, compiled to WebAssembly</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50674218">讨论</a></h3><p>567 分 · 155 条评论 · unkernel.dev · Hacker News</p>
+<p>将真实Linux内核编译为WebAssembly的项目。</p>
+<p><code>#infra</code> <code>#linux</code> <code>#hardware</code></p>
+<h3 id="Tabernetes-A-Kubernetes-cluster-whose-nodes-are-browser-tabs-·-讨论"><a href="#Tabernetes-A-Kubernetes-cluster-whose-nodes-are-browser-tabs-·-讨论" class="headerlink" title="Tabernetes: A Kubernetes cluster whose nodes are browser tabs · 讨论"></a><a target="_blank" rel="noopener" href="https://tabernet.es/">Tabernetes: A Kubernetes cluster whose nodes are browser tabs</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50672521">讨论</a></h3><p>215 分 · 70 条评论 · tabernet.es · Hacker News</p>
+<p>浏览器标签页充当Kubernetes节点，关掉标签页节点即消失、Pod被迁移。</p>
+<p><code>#infra</code> <code>#linux</code> <code>#web</code></p>
+<h3 id="Google-will-soon-share-Android-developers’-addresses-publicly-·-讨论"><a href="#Google-will-soon-share-Android-developers’-addresses-publicly-·-讨论" class="headerlink" title="Google will soon share Android developers’ addresses publicly · 讨论"></a><a target="_blank" rel="noopener" href="https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/">Google will soon share Android developers’ addresses publicly</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50678026">讨论</a></h3><p>135 分 · 95 条评论 · engadget.com · Hacker News</p>
+<p>Google将于2027年3月起在应用页面公开Android开发者的电话与地址。</p>
+<p><code>#infra</code> <code>#security</code> <code>#policy</code></p>
+<h3 id="The-AT-T-Unix-PC-3B1-VM-·-讨论"><a href="#The-AT-T-Unix-PC-3B1-VM-·-讨论" class="headerlink" title="The AT&amp;T Unix PC (3B1) VM · 讨论"></a><a target="_blank" rel="noopener" href="https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/">The AT&amp;T Unix PC (3B1) VM</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50670841">讨论</a></h3><p>88 分 · 15 条评论 · virtuallyfun.com · Hacker News</p>
+<p>为AT&amp;T Unix PC(3B1)提供含完整软件包的模拟器镜像，并补上网络与鼠标支持。</p>
+<p><code>#infra</code> <code>#hardware</code> <code>#linux</code></p>
+<h2 id="长文-观点"><a href="#长文-观点" class="headerlink" title="长文 &#x2F; 观点"></a>长文 &#x2F; 观点</h2><h3 id="I-am-scared-Careless-People-–-Sarah-Wynn-Williams-on-living-under-a-gag-order-·-讨论"><a href="#I-am-scared-Careless-People-–-Sarah-Wynn-Williams-on-living-under-a-gag-order-·-讨论" class="headerlink" title="I am scared: Careless People – Sarah Wynn-Williams on living under a gag order · 讨论"></a><a target="_blank" rel="noopener" href="https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours">I am scared: Careless People – Sarah Wynn-Williams on living under a gag order</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50671301">讨论</a></h3><p>215 分 · 130 条评论 · theguardian.com · Hacker News</p>
+<p>《Careless People》作者谈在封口令下生活并呼吁对抗大科技公司。</p>
+<p><code>#essay</code> <code>#policy</code></p>
+<h3 id="The-race-is-not-inevitable-·-讨论"><a href="#The-race-is-not-inevitable-·-讨论" class="headerlink" title="The race is not inevitable · 讨论"></a><a target="_blank" rel="noopener" href="https://ryo.lu/journal/the-race-is-not-inevitable">The race is not inevitable</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50680085">讨论</a></h3><p>157 分 · 138 条评论 · ryo.lu · Hacker News</p>
+<p>文章主张AI竞赛并非不可避免。</p>
+<p><code>#essay</code> <code>#policy</code></p>
+<h2 id="其他"><a href="#其他" class="headerlink" title="其他"></a>其他</h2><h3 id="Farewell-·-讨论"><a href="#Farewell-·-讨论" class="headerlink" title="Farewell · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/p-e-w/heretic/issues/601">Farewell</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50676672">讨论</a></h3><p>980 分 · 395 条评论 · github.com · Hacker News</p>
+<p>Heretic作者宣布项目终止并归档仓库，不指定继任者，交由社区决定是否继续。</p>
+<h3 id="Audible-removes-download-option-for-purchased-audiobooks-·-讨论"><a href="#Audible-removes-download-option-for-purchased-audiobooks-·-讨论" class="headerlink" title="Audible removes download option for purchased audiobooks · 讨论"></a><a target="_blank" rel="noopener" href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">Audible removes download option for purchased audiobooks</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50676723">讨论</a></h3><p>967 分 · 397 条评论 · consumerrights.wiki · Hacker News</p>
+<p>Audible美国站取消已购有声书的直接文件下载，仅支持云播放或经AudibleSync传输。</p>
+<h3 id="Michael-Nielsen-took-down-his-book-on-neural-nets-·-讨论"><a href="#Michael-Nielsen-took-down-his-book-on-neural-nets-·-讨论" class="headerlink" title="Michael Nielsen took down his book on neural nets · 讨论"></a><a target="_blank" rel="noopener" href="https://neuralnetworksanddeeplearning.com/">Michael Nielsen took down his book on neural nets</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50670757">讨论</a></h3><p>657 分 · 489 条评论 · neuralnetworksanddeeplearning.com · Hacker News</p>
+<p>Michael Nielsen因对前沿实验室鲁莽行为与灾难风险的担忧，下架其神经网络书。</p>
+<h3 id="Moratorium-·-讨论"><a href="#Moratorium-·-讨论" class="headerlink" title="Moratorium · 讨论"></a><a target="_blank" rel="noopener" href="https://www-cs-faculty.stanford.edu/~knuth/moratorium.html">Moratorium</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50674452">讨论</a></h3><p>534 分 · 362 条评论 · www-cs-faculty.stanford.edu · Hacker News</p>
+<p>LLM让读者报错速度超出作者处理能力，作者暂停受理11月25日后的新报告。</p>
+<p>另见：<a target="_blank" rel="noopener" href="https://cs.stanford.edu/~knuth/moratorium.html">Moratorium</a></p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/policy/" rel="tag"># policy</a>
+              <a href="/tags/ai/" rel="tag"># ai</a>
+              <a href="/tags/hardware/" rel="tag"># hardware</a>
+              <a href="/tags/infra/" rel="tag"># infra</a>
+              <a href="/tags/security/" rel="tag"># security</a>
+              <a href="/tags/oss/" rel="tag"># oss</a>
+              <a href="/tags/llm/" rel="tag"># llm</a>
+              <a href="/tags/essay/" rel="tag"># essay</a>
+              <a href="/tags/agents/" rel="tag"># agents</a>
+              <a href="/tags/linux/" rel="tag"># linux</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/finance/2026/11/29-morning" rel="prev" title="2026-11-29 · 财经早报">
+                  <i class="fa fa-angle-left"></i> 2026-11-29 · 财经早报
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/finance/2026/11/29-evening" rel="next" title="2026-11-29 · 财经晚报">
+                  2026-11-29 · 财经晚报 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">内容版权归原作者，此处仅聚合标题与链接</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
