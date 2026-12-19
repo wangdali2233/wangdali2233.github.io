@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"wangdali2233.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026-12-17 · 技术信息聚合">
+<meta property="og:url" content="https://wangdali2233.github.io/tech/2026/12/17">
+<meta property="og:site_name" content="每日信息">
+<meta property="og:description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-16T23:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-19T09:50:12.637Z">
+<meta property="article:author" content="wangdali2233">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="hardware">
+<meta property="article:tag" content="infra">
+<meta property="article:tag" content="business">
+<meta property="article:tag" content="security">
+<meta property="article:tag" content="oss">
+<meta property="article:tag" content="release">
+<meta property="article:tag" content="essay">
+<meta property="article:tag" content="web">
+<meta property="article:tag" content="video">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://wangdali2233.github.io/tech/2026/12/17">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":"","permalink":"https://wangdali2233.github.io/tech/2026/12/17","path":"/tech/2026/12/17.html","title":"2026-12-17 · 技术信息聚合"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2026-12-17 · 技术信息聚合 | 每日信息</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="每日信息" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">每日信息</p>
+      <i class="logo-line"></i>
+    </a>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-技术"><a href="/categories/tech/" rel="section"><i class="fa fa-microchip fa-fw"></i>技术</a></li><li class="menu-item menu-item-财经"><a href="/categories/finance/" rel="section"><i class="fa fa-line-chart fa-fw"></i>财经</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E6%97%A5%E8%A6%81%E7%82%B9"><span class="nav-text">今日要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AI-%E6%A8%A1%E5%9E%8B"><span class="nav-text">AI &#x2F; 模型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Gemini-Titanium-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Gemini Titanium · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Google-to-pay-1B-let-schools-opt-out-of-AI-mode-in-FTC-settlement-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Google to pay $1B, let schools opt out of AI mode in FTC settlement · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#10-years-after-%E2%80%9Cstop-training-radiologists%E2%80%9D-AI-fails-81-93-of-full-CT-reports-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">10 years after “stop training radiologists”, AI fails 81-93% of full CT reports · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#We-call-upon-Congress-to-protect-open-source-and-open-weight-A-I-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">We call upon Congress to protect open source and open-weight A.I. · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Gemini-Decision-2-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Gemini Decision 2 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#AI-attack-tools-are-making-margin-calls-on-tech-debt-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">AI attack tools are making margin calls on tech debt · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#AI-undermines-decades-of-research-on-effective-problem-solving-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">AI undermines decades of research on effective problem solving · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BC%80%E6%BA%90-%E5%B7%A5%E5%85%B7"><span class="nav-text">开源 &#x2F; 工具</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#openpilot-1-0-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">openpilot 1.0 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Volumetric-clouds-in-WebGL-2-rendered-in-real-time-in-the-browser-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Volumetric clouds in WebGL 2, rendered in real time in the browser · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Opensky-%E2%80%93-Open-source-alternative-to-OpenAI-Skydive-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Opensky – Open-source alternative to OpenAI Skydive · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD"><span class="nav-text">基础设施</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Micron-and-Apple-expand-partnership-with-American-made-memory-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Micron and Apple expand partnership with American-made memory · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Allstate-has-been-attacked-almost-continuously-by-AI-tools-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Allstate has been attacked almost continuously by AI tools · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Tapping-Don%E2%80%99t-Allow-did-not-stop-an-app-from-accessing-camera-in-iOS-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Tapping Don’t Allow did not stop an app from accessing camera in iOS · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#North-Korea-behind-83-of-global-crypto-theft-in-2026-report-says-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">North Korea behind 83% of global crypto theft in 2026, report says · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%95%BF%E6%96%87-%E8%A7%82%E7%82%B9"><span class="nav-text">长文 &#x2F; 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#I-figured-out-how-to-handle-cell-phones-in-my-classroom-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">I figured out how to handle cell phones in my classroom · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Ask-HN-Are-you-using-your-co-workers-vibecoded-tools"><span class="nav-text">Ask HN: Are you using your co-workers vibecoded tools?</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%85%B6%E4%BB%96"><span class="nav-text">其他</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#The-end-of-Anna%E2%80%99s-Archive-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">The end of Anna’s Archive · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Own-Your-Phone-Initiative-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Own Your Phone Initiative · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Rtings-discovers-TV-firmware-mentioning-their-name-used-to-cheat-during-testing-video-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Lutnick-Demanded-a-15-Stake-in-Samsung-Before-Last-Year%E2%80%99s-U-S-S-Korea-Summit-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Lutnick Demanded a 15% Stake in Samsung Before Last Year’s U.S.-S.Korea Summit · 讨论</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">wangdali2233</p>
+  <div class="site-description" itemprop="description">技术信息聚合 · 财经，每天更新</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">173</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">36</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://github.com/wangdali2233" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wangdali2233" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://wangdali2233.github.io/tech/2026/12/17">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="wangdali2233">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="每日信息">
+      <meta itemprop="description" content="技术信息聚合 · 财经，每天更新">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2026-12-17 · 技术信息聚合 | 每日信息">
+      <meta itemprop="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2026-12-17 · 技术信息聚合
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-12-17 07:00  " itemprop="dateCreated datePublished" datetime="2026-12-17T07:00:00+08:00">2026-12-17 07:00</time>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">今日 20 条 · 1 个源 · AI / 模型、开源 / 工具、基础设施</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>本期收录 20 条，来自 1 个源，覆盖 12-16 07:00 → 12-17 07:00。</p>
+<h2 id="今日要点"><a href="#今日要点" class="headerlink" title="今日要点"></a>今日要点</h2><ol>
+<li><a target="_blank" rel="noopener" href="https://annas-archive.gl/">The end of Anna’s Archive</a></li>
+<li><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Gemini Titanium</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.ownyourphone.org/">Own Your Phone Initiative</a></li>
+</ol>
+<span id="more"></span>
+
+<h2 id="AI-模型"><a href="#AI-模型" class="headerlink" title="AI &#x2F; 模型"></a>AI &#x2F; 模型</h2><h3 id="Gemini-Titanium-·-讨论"><a href="#Gemini-Titanium-·-讨论" class="headerlink" title="Gemini Titanium · 讨论"></a><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Gemini Titanium</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50921547">讨论</a></h3><p>603 分 · 291 条评论 · blog.google · Hacker News</p>
+<p>Google 推出 Gemini Titanium，面向前沿网络防御场景。</p>
+<p><code>#ai</code></p>
+<h3 id="Google-to-pay-1B-let-schools-opt-out-of-AI-mode-in-FTC-settlement-·-讨论"><a href="#Google-to-pay-1B-let-schools-opt-out-of-AI-mode-in-FTC-settlement-·-讨论" class="headerlink" title="Google to pay $1B, let schools opt out of AI mode in FTC settlement · 讨论"></a><a target="_blank" rel="noopener" href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/">Google to pay $1B, let schools opt out of AI mode in FTC settlement</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50921426">讨论</a></h3><p>535 分 · 213 条评论 · reuters.com · Hacker News</p>
+<p>Google 同意支付 10 亿美元并允许学校退出 AI 模式，以和解 FTC 指控。</p>
+<p><code>#ai</code></p>
+<h3 id="10-years-after-“stop-training-radiologists”-AI-fails-81-93-of-full-CT-reports-·-讨论"><a href="#10-years-after-“stop-training-radiologists”-AI-fails-81-93-of-full-CT-reports-·-讨论" class="headerlink" title="10 years after “stop training radiologists”, AI fails 81-93% of full CT reports · 讨论"></a><a target="_blank" rel="noopener" href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">10 years after “stop training radiologists”, AI fails 81-93% of full CT reports</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50917761">讨论</a></h3><p>558 分 · 335 条评论 · radaibench.org · Hacker News</p>
+<p>独立基准 RadAIBench 测试显示，前沿 AI 模型在完整 CT 报告任务上失败率高达 81%-93%，远未达到自主诊断水平。</p>
+<p><code>#ai</code></p>
+<h3 id="We-call-upon-Congress-to-protect-open-source-and-open-weight-A-I-·-讨论"><a href="#We-call-upon-Congress-to-protect-open-source-and-open-weight-A-I-·-讨论" class="headerlink" title="We call upon Congress to protect open source and open-weight A.I. · 讨论"></a><a target="_blank" rel="noopener" href="https://openintelligence.foundation/protect-open-models/">We call upon Congress to protect open source and open-weight A.I.</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50913048">讨论</a></h3><p>1156 分 · 391 条评论 · openintelligence.foundation · Hacker News</p>
+<p>公民、研究者等联名呼吁国会保护开源与开放权重 AI，反对 TRACE 等法案威胁第一修正案权利与技术独立。</p>
+<p><code>#ai</code></p>
+<h3 id="Gemini-Decision-2-·-讨论"><a href="#Gemini-Decision-2-·-讨论" class="headerlink" title="Gemini Decision 2 · 讨论"></a><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Gemini Decision 2</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50911482">讨论</a></h3><p>606 分 · 178 条评论 · blog.google · Hacker News</p>
+<p>发布 Gemini Decision 2，定位为前沿决策模型。</p>
+<p><code>#ai</code></p>
+<h3 id="AI-attack-tools-are-making-margin-calls-on-tech-debt-·-讨论"><a href="#AI-attack-tools-are-making-margin-calls-on-tech-debt-·-讨论" class="headerlink" title="AI attack tools are making margin calls on tech debt · 讨论"></a><a target="_blank" rel="noopener" href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI attack tools are making margin calls on tech debt</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50914441">讨论</a></h3><p>499 分 · 287 条评论 · krebsonsecurity.com · Hacker News</p>
+<p>AI 攻击平台 ARTEX 等自动化工具利用配置错误与凭证泄露大规模渗透企业，代码虽下架但已衍生出多个变体。</p>
+<p><code>#ai</code></p>
+<h3 id="AI-undermines-decades-of-research-on-effective-problem-solving-·-讨论"><a href="#AI-undermines-decades-of-research-on-effective-problem-solving-·-讨论" class="headerlink" title="AI undermines decades of research on effective problem solving · 讨论"></a><a target="_blank" rel="noopener" href="https://www.fast.ai/posts/2026-12-09-problem-finding/">AI undermines decades of research on effective problem solving</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50921804">讨论</a></h3><p>320 分 · 141 条评论 · fast.ai · Hacker News</p>
+<p>作者指出当前 AI 模型仅擅长解决明确定义的问题，而研究表明最难的是发现正确问题，AI 训练范式与有效解决问题研究相悖。</p>
+<p><code>#ai</code></p>
+<h2 id="开源-工具"><a href="#开源-工具" class="headerlink" title="开源 &#x2F; 工具"></a>开源 &#x2F; 工具</h2><h3 id="openpilot-1-0-·-讨论"><a href="#openpilot-1-0-·-讨论" class="headerlink" title="openpilot 1.0 · 讨论"></a><a target="_blank" rel="noopener" href="https://blog.comma.ai/openpilot1.0/">openpilot 1.0</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50909348">讨论</a></h3><p>1093 分 · 425 条评论 · blog.comma.ai · Hacker News</p>
+<p>openpilot 1.0 发布，基于 1000 万分钟人类驾驶数据端到端学习，支持 335 款车型，实现转向油刹一体化。</p>
+<p><code>#oss</code> <code>#release</code></p>
+<h3 id="Volumetric-clouds-in-WebGL-2-rendered-in-real-time-in-the-browser-·-讨论"><a href="#Volumetric-clouds-in-WebGL-2-rendered-in-real-time-in-the-browser-·-讨论" class="headerlink" title="Volumetric clouds in WebGL 2, rendered in real time in the browser · 讨论"></a><a target="_blank" rel="noopener" href="https://cloud-lab-lovis.vercel.app/">Volumetric clouds in WebGL 2, rendered in real time in the browser</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50917360">讨论</a></h3><p>429 分 · 84 条评论 · cloud-lab-lovis.vercel.app · Hacker News</p>
+<p>演示在浏览器中使用 WebGL 2 实时渲染体积云效果。</p>
+<p><code>#oss</code> <code>#web</code></p>
+<h3 id="Opensky-–-Open-source-alternative-to-OpenAI-Skydive-·-讨论"><a href="#Opensky-–-Open-source-alternative-to-OpenAI-Skydive-·-讨论" class="headerlink" title="Opensky – Open-source alternative to OpenAI Skydive · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/saadkamal/opensky">Opensky – Open-source alternative to OpenAI Skydive</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50920909">讨论</a></h3><p>392 分 · 103 条评论 · github.com · Hacker News</p>
+<p>Opensky 作为 OpenAI Skydive 的开源替代方案出现，但正文仅显示登录会话提示，无实质内容。</p>
+<p><code>#oss</code> <code>#ai</code></p>
+<h2 id="基础设施"><a href="#基础设施" class="headerlink" title="基础设施"></a>基础设施</h2><h3 id="Micron-and-Apple-expand-partnership-with-American-made-memory-·-讨论"><a href="#Micron-and-Apple-expand-partnership-with-American-made-memory-·-讨论" class="headerlink" title="Micron and Apple expand partnership with American-made memory · 讨论"></a><a target="_blank" rel="noopener" href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/">Micron and Apple expand partnership with American-made memory</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50920167">讨论</a></h3><p>392 分 · 180 条评论 · apple.com · Hacker News</p>
+<p>美光与苹果扩大合作，约 85 亿美元投资在美生产 LPDDR5X 内存，用于苹果自研 5G 基带，2028 年量产。</p>
+<p><code>#hardware</code></p>
+<h3 id="Allstate-has-been-attacked-almost-continuously-by-AI-tools-·-讨论"><a href="#Allstate-has-been-attacked-almost-continuously-by-AI-tools-·-讨论" class="headerlink" title="Allstate has been attacked almost continuously by AI tools · 讨论"></a><a target="_blank" rel="noopener" href="https://www.allstate.com/serviceupdate">Allstate has been attacked almost continuously by AI tools</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50921788">讨论</a></h3><p>384 分 · 291 条评论 · allstate.com · Hacker News</p>
+<p>Allstate 遭持续 AI 驱动网络攻击，导致系统间歇性停机，已启用备用方案并免除滞纳金、恢复保单。</p>
+<p><code>#security</code></p>
+<h3 id="Tapping-Don’t-Allow-did-not-stop-an-app-from-accessing-camera-in-iOS-·-讨论"><a href="#Tapping-Don’t-Allow-did-not-stop-an-app-from-accessing-camera-in-iOS-·-讨论" class="headerlink" title="Tapping Don’t Allow did not stop an app from accessing camera in iOS · 讨论"></a><a target="_blank" rel="noopener" href="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/">Tapping Don’t Allow did not stop an app from accessing camera in iOS</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50924548">讨论</a></h3><p>267 分 · 75 条评论 · dbg.re · Hacker News</p>
+<p>iOS 权限绕过漏洞：点击“拒绝”后，恶意应用仍可通过 Measure 进程的相机权限获取实时画面，Apple 已在 10 月修复 CVE-2026-86990。</p>
+<p><code>#security</code></p>
+<h3 id="North-Korea-behind-83-of-global-crypto-theft-in-2026-report-says-·-讨论"><a href="#North-Korea-behind-83-of-global-crypto-theft-in-2026-report-says-·-讨论" class="headerlink" title="North Korea behind 83% of global crypto theft in 2026, report says · 讨论"></a><a target="_blank" rel="noopener" href="https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/">North Korea behind 83% of global crypto theft in 2026, report says</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50916849">讨论</a></h3><p>323 分 · 214 条评论 · upi.com · Hacker News</p>
+<p>报告称 2026 年全球加密货币窃盗 83% 归因于朝鲜黑客组织。</p>
+<p><code>#security</code></p>
+<h2 id="长文-观点"><a href="#长文-观点" class="headerlink" title="长文 &#x2F; 观点"></a>长文 &#x2F; 观点</h2><h3 id="I-figured-out-how-to-handle-cell-phones-in-my-classroom-·-讨论"><a href="#I-figured-out-how-to-handle-cell-phones-in-my-classroom-·-讨论" class="headerlink" title="I figured out how to handle cell phones in my classroom · 讨论"></a><a target="_blank" rel="noopener" href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved">I figured out how to handle cell phones in my classroom</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50915069">讨论</a></h3><p>620 分 · 489 条评论 · jaywamsted.substack.com · Hacker News</p>
+<p>教师放弃强制收缴手机，改用长篇科普演讲解释大脑机制与研究，成功让学生自主管控手机使用。</p>
+<p><code>#essay</code></p>
+<h3 id="Ask-HN-Are-you-using-your-co-workers-vibecoded-tools"><a href="#Ask-HN-Are-you-using-your-co-workers-vibecoded-tools" class="headerlink" title="Ask HN: Are you using your co-workers vibecoded tools?"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50908326">Ask HN: Are you using your co-workers vibecoded tools?</a></h3><p>411 分 · 334 条评论 · news.ycombinator.com · Hacker News</p>
+<p>HN 提问：团队成员各自开发“氛围编码”内部工具，但彼此不使用对方工具，讨论复用困难的原因。</p>
+<p><code>#essay</code></p>
+<h2 id="其他"><a href="#其他" class="headerlink" title="其他"></a>其他</h2><h3 id="The-end-of-Anna’s-Archive-·-讨论"><a href="#The-end-of-Anna’s-Archive-·-讨论" class="headerlink" title="The end of Anna’s Archive · 讨论"></a><a target="_blank" rel="noopener" href="https://annas-archive.gl/">The end of Anna’s Archive</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50924202">讨论</a></h3><p>1903 分 · 426 条评论 · annas-archive.gl · Hacker News</p>
+<p>Anna’s Archive 因执法行动被锁定服务器，宣布可能停止运营，数据已由志愿者备份，捐款无法退还。</p>
+<h3 id="Own-Your-Phone-Initiative-·-讨论"><a href="#Own-Your-Phone-Initiative-·-讨论" class="headerlink" title="Own Your Phone Initiative · 讨论"></a><a target="_blank" rel="noopener" href="https://www.ownyourphone.org/">Own Your Phone Initiative</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50925154">讨论</a></h3><p>489 分 · 161 条评论 · ownyourphone.org · Hacker News</p>
+<p>“拥有你的手机”倡议推动国际立法，反对厂商锁定引导程序限制用户安装自定义系统，指责其造成电子垃圾与计划性报废。</p>
+<h3 id="Rtings-discovers-TV-firmware-mentioning-their-name-used-to-cheat-during-testing-video-·-讨论"><a href="#Rtings-discovers-TV-firmware-mentioning-their-name-used-to-cheat-during-testing-video-·-讨论" class="headerlink" title="Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] · 讨论"></a><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=1Lka-hNXP74">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50912948">讨论</a></h3><p>992 分 · 315 条评论 · youtube.com · Hacker News</p>
+<p>Rtings 发现电视固件中包含其品牌名称，疑在测试时作弊优化表现。</p>
+<p><code>#video</code></p>
+<h3 id="Lutnick-Demanded-a-15-Stake-in-Samsung-Before-Last-Year’s-U-S-S-Korea-Summit-·-讨论"><a href="#Lutnick-Demanded-a-15-Stake-in-Samsung-Before-Last-Year’s-U-S-S-Korea-Summit-·-讨论" class="headerlink" title="Lutnick Demanded a 15% Stake in Samsung Before Last Year’s U.S.-S.Korea Summit · 讨论"></a><a target="_blank" rel="noopener" href="https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b">Lutnick Demanded a 15% Stake in Samsung Before Last Year’s U.S.-S.Korea Summit</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50918608">讨论</a></h3><p>403 分 · 396 条评论 · ft.com · Hacker News</p>
+<p>据报道，Lutnick 在去年美韩峰会前要求三星给予 15% 股份。</p>
+<p><code>#business</code></p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/ai/" rel="tag"># ai</a>
+              <a href="/tags/hardware/" rel="tag"># hardware</a>
+              <a href="/tags/infra/" rel="tag"># infra</a>
+              <a href="/tags/business/" rel="tag"># business</a>
+              <a href="/tags/security/" rel="tag"># security</a>
+              <a href="/tags/oss/" rel="tag"># oss</a>
+              <a href="/tags/release/" rel="tag"># release</a>
+              <a href="/tags/essay/" rel="tag"># essay</a>
+              <a href="/tags/web/" rel="tag"># web</a>
+              <a href="/tags/video/" rel="tag"># video</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/17-morning" rel="prev" title="2026-12-17 · 财经早报">
+                  <i class="fa fa-angle-left"></i> 2026-12-17 · 财经早报
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/17-evening" rel="next" title="2026-12-17 · 财经晚报">
+                  2026-12-17 · 财经晚报 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">内容版权归原作者，此处仅聚合标题与链接</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>

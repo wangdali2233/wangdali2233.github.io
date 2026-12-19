@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"wangdali2233.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026-12-19 · 技术信息聚合">
+<meta property="og:url" content="https://wangdali2233.github.io/tech/2026/12/19">
+<meta property="og:site_name" content="每日信息">
+<meta property="og:description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-18T23:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-19T09:50:12.638Z">
+<meta property="article:author" content="wangdali2233">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="hardware">
+<meta property="article:tag" content="infra">
+<meta property="article:tag" content="security">
+<meta property="article:tag" content="oss">
+<meta property="article:tag" content="llm">
+<meta property="article:tag" content="release">
+<meta property="article:tag" content="essay">
+<meta property="article:tag" content="video">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://wangdali2233.github.io/tech/2026/12/19">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":"","permalink":"https://wangdali2233.github.io/tech/2026/12/19","path":"/tech/2026/12/19.html","title":"2026-12-19 · 技术信息聚合"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2026-12-19 · 技术信息聚合 | 每日信息</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="每日信息" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">每日信息</p>
+      <i class="logo-line"></i>
+    </a>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-技术"><a href="/categories/tech/" rel="section"><i class="fa fa-microchip fa-fw"></i>技术</a></li><li class="menu-item menu-item-财经"><a href="/categories/finance/" rel="section"><i class="fa fa-line-chart fa-fw"></i>财经</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E6%97%A5%E8%A6%81%E7%82%B9"><span class="nav-text">今日要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AI-%E6%A8%A1%E5%9E%8B"><span class="nav-text">AI &#x2F; 模型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Gemini-Helium-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Gemini Helium · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Anthropic%E2%80%99s-Rattle-Language-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Anthropic’s Rattle Language · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Mistral-5-Nano-and-Flash-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Mistral 5 Nano and Flash · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#GPT%E2%80%91Live%E2%80%911-2-with-full-duplex-video-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">GPT‑Live‑1.2 with full-duplex video · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Lies-Damned-Lies-and-AI-Benchmarks-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Lies, Damned Lies, and AI Benchmarks · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BC%80%E6%BA%90-%E5%B7%A5%E5%85%B7"><span class="nav-text">开源 &#x2F; 工具</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Anna%E2%80%99s-Archive-Torrent-Swarm-Triage-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Anna’s Archive Torrent Swarm Triage · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Pangram-Bounty-Claimed-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Pangram Bounty Claimed · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD"><span class="nav-text">基础设施</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#NoModem-%E2%80%93-LTE-on-a-5-ESP32-S3-no-modem-chip-no-SIM-card-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#IP-address-retention-by-ISPs-approved-in-Germany-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">IP address retention by ISPs approved in Germany · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#British-tax-agency-was-hacked-and-never-told-8-5M-people-their-data-was-stolen-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">British tax agency was hacked and never told 8.5M people their data was stolen · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#1Password-autofill-leaked-name-email-and-partial-card-numbers-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">1Password autofill leaked name, email and partial card numbers · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Magnolia-a-free-post-quantum-CA-operated-in-Europe-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Magnolia, a free post-quantum CA operated in Europe · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Contabo-got-pwned-How-bad-is-it-They%E2%80%99d-like-to-know-too-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Contabo got pwned. How bad is it? They’d like to know too · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Keycloak-authentication-bypass-account-takeover-vulnerability-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Keycloak authentication bypass&#x2F;account takeover vulnerability · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#My-first-hardware-project-in-Shenzhen-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">My first hardware project in Shenzhen · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%95%BF%E6%96%87-%E8%A7%82%E7%82%B9"><span class="nav-text">长文 &#x2F; 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Long-Live-Anna%E2%80%99s-Archive-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Long Live Anna’s Archive · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Everything-Is-Shit-Now-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Everything Is Shit Now · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#The-Hacker-News-community-in-your-city-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">The Hacker News community in your city · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Ask-HN-Should-HN-have-its-own-meet-page"><span class="nav-text">Ask HN: Should HN have its own &#x2F;meet page?</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#The-irony-behind-Anna%E2%80%99s-Archive-shutdown-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">The irony behind Anna’s Archive shutdown · 讨论</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">wangdali2233</p>
+  <div class="site-description" itemprop="description">技术信息聚合 · 财经，每天更新</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">173</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">36</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://github.com/wangdali2233" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wangdali2233" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://wangdali2233.github.io/tech/2026/12/19">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="wangdali2233">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="每日信息">
+      <meta itemprop="description" content="技术信息聚合 · 财经，每天更新">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2026-12-19 · 技术信息聚合 | 每日信息">
+      <meta itemprop="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2026-12-19 · 技术信息聚合
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-12-19 07:00  " itemprop="dateCreated datePublished" datetime="2026-12-19T07:00:00+08:00">2026-12-19 07:00</time>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">今日 20 条 · 1 个源 · AI / 模型、开源 / 工具、基础设施</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>本期收录 20 条，来自 1 个源，覆盖 12-18 07:00 → 12-19 07:00。</p>
+<h2 id="今日要点"><a href="#今日要点" class="headerlink" title="今日要点"></a>今日要点</h2><ol>
+<li><a target="_blank" rel="noopener" href="https://murugappan.com/long-live-annas-archive/">Long Live Anna’s Archive</a></li>
+<li><a target="_blank" rel="noopener" href="https://project-elyx.github.io/ATor/">Anna’s Archive Torrent Swarm Triage</a></li>
+<li><a target="_blank" rel="noopener" href="https://enshittification.peng.ly/">Everything Is Shit Now</a></li>
+</ol>
+<span id="more"></span>
+
+<h2 id="AI-模型"><a href="#AI-模型" class="headerlink" title="AI &#x2F; 模型"></a>AI &#x2F; 模型</h2><h3 id="Gemini-Helium-·-讨论"><a href="#Gemini-Helium-·-讨论" class="headerlink" title="Gemini Helium · 讨论"></a><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50953587">讨论</a></h3><p>556 分 · 459 条评论 · blog.google · Hacker News</p>
+<p>Gemini Helium是面向高负载工作负载的快速AI模型。</p>
+<p><code>#llm</code></p>
+<p>另见：<a target="_blank" rel="noopener" href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium">Gemini Helium</a></p>
+<h3 id="Anthropic’s-Rattle-Language-·-讨论"><a href="#Anthropic’s-Rattle-Language-·-讨论" class="headerlink" title="Anthropic’s Rattle Language · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/anthropics/rattle">Anthropic’s Rattle Language</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50953345">讨论</a></h3><p>520 分 · 336 条评论 · github.com · Hacker News</p>
+<p>GitHub仓库页面，包含antt、rattle、skills、x86-model等文件夹和提交记录。</p>
+<p><code>#llm</code></p>
+<h3 id="Mistral-5-Nano-and-Flash-·-讨论"><a href="#Mistral-5-Nano-and-Flash-·-讨论" class="headerlink" title="Mistral 5 Nano and Flash · 讨论"></a><a target="_blank" rel="noopener" href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano and Flash</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50940325">讨论</a></h3><p>1642 分 · 387 条评论 · mistral.ai · Hacker News</p>
+<p>Mistral AI与NVIDIA联合发布Mistral 5 Nano和Flash两款高效开放权重模型。</p>
+<p><code>#llm</code> <code>#release</code></p>
+<h3 id="GPT‑Live‑1-2-with-full-duplex-video-·-讨论"><a href="#GPT‑Live‑1-2-with-full-duplex-video-·-讨论" class="headerlink" title="GPT‑Live‑1.2 with full-duplex video · 讨论"></a><a target="_blank" rel="noopener" href="https://openai.com/index/introducing-gpt-live-1-2/">GPT‑Live‑1.2 with full-duplex video</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50953208">讨论</a></h3><p>370 分 · 163 条评论 · openai.com · Hacker News</p>
+<p>GPT‑Live‑1.2支持全双工视频，可同时听说看，现已成为Plus等用户的默认语音模型。</p>
+<p><code>#llm</code> <code>#video</code></p>
+<h3 id="Lies-Damned-Lies-and-AI-Benchmarks-·-讨论"><a href="#Lies-Damned-Lies-and-AI-Benchmarks-·-讨论" class="headerlink" title="Lies, Damned Lies, and AI Benchmarks · 讨论"></a><a target="_blank" rel="noopener" href="https://hamel.dev/blog/posts/benchmarks/">Lies, Damned Lies, and AI Benchmarks</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50948647">讨论</a></h3><p>453 分 · 169 条评论 · hamel.dev · Hacker News</p>
+<p>调查公开AI基准测试的缺陷，指出其对AI支出和认知影响大，但存在任务不可能、评分错误等问题。</p>
+<p><code>#llm</code> <code>#security</code></p>
+<h2 id="开源-工具"><a href="#开源-工具" class="headerlink" title="开源 &#x2F; 工具"></a>开源 &#x2F; 工具</h2><h3 id="Anna’s-Archive-Torrent-Swarm-Triage-·-讨论"><a href="#Anna’s-Archive-Torrent-Swarm-Triage-·-讨论" class="headerlink" title="Anna’s Archive Torrent Swarm Triage · 讨论"></a><a target="_blank" rel="noopener" href="https://project-elyx.github.io/ATor/">Anna’s Archive Torrent Swarm Triage</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50955002">讨论</a></h3><p>777 分 · 241 条评论 · project-elyx.github.io · Hacker News</p>
+<p>提供刷新数据仓库，挑选最关键的种子，根据可用空间提交更新JSON的拉取请求。</p>
+<p><code>#oss</code> <code>#release</code></p>
+<h3 id="Pangram-Bounty-Claimed-·-讨论"><a href="#Pangram-Bounty-Claimed-·-讨论" class="headerlink" title="Pangram Bounty Claimed · 讨论"></a><a target="_blank" rel="noopener" href="https://www.pangram.com/blog/false-positive-bounty-update-2026">Pangram Bounty Claimed</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50944080">讨论</a></h3><p>311 分 · 248 条评论 · pangram.com · Hacker News</p>
+<p>Pangram悬赏2500美元寻找被误判为AI的人类文本，匿名获奖者通过分类模型和子代理在海量文本中找到误报样本。</p>
+<p><code>#oss</code> <code>#release</code></p>
+<h2 id="基础设施"><a href="#基础设施" class="headerlink" title="基础设施"></a>基础设施</h2><h3 id="NoModem-–-LTE-on-a-5-ESP32-S3-no-modem-chip-no-SIM-card-·-讨论"><a href="#NoModem-–-LTE-on-a-5-ESP32-S3-no-modem-chip-no-SIM-card-·-讨论" class="headerlink" title="NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/jonathanmuller/NoModem">NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50947421">讨论</a></h3><p>654 分 · 176 条评论 · github.com · Hacker News</p>
+<p>在5美元ESP32-S3上实现LTE连接，无需调制解调器芯片和SIM卡。</p>
+<p><code>#infra</code> <code>#hardware</code></p>
+<h3 id="IP-address-retention-by-ISPs-approved-in-Germany-·-讨论"><a href="#IP-address-retention-by-ISPs-approved-in-Germany-·-讨论" class="headerlink" title="IP address retention by ISPs approved in Germany · 讨论"></a><a target="_blank" rel="noopener" href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">IP address retention by ISPs approved in Germany</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50950000">讨论</a></h3><p>446 分 · 348 条评论 · bundestag.de · Hacker News</p>
+<p>德国联邦议院相关页面，涉及议员、立法、委员会等议会信息，未明确提及IP保留细节。</p>
+<p><code>#infra</code> <code>#security</code></p>
+<h3 id="British-tax-agency-was-hacked-and-never-told-8-5M-people-their-data-was-stolen-·-讨论"><a href="#British-tax-agency-was-hacked-and-never-told-8-5M-people-their-data-was-stolen-·-讨论" class="headerlink" title="British tax agency was hacked and never told 8.5M people their data was stolen · 讨论"></a><a target="_blank" rel="noopener" href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">British tax agency was hacked and never told 8.5M people their data was stolen</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50955223">讨论</a></h3><p>306 分 · 59 条评论 · therecord.media · Hacker News</p>
+<p>英国税务局HMRC知晓服务器漏洞六年未修复，导致850万人姓名地址被窃且未获告知。</p>
+<p><code>#infra</code> <code>#security</code></p>
+<h3 id="1Password-autofill-leaked-name-email-and-partial-card-numbers-·-讨论"><a href="#1Password-autofill-leaked-name-email-and-partial-card-numbers-·-讨论" class="headerlink" title="1Password autofill leaked name, email and partial card numbers · 讨论"></a><a target="_blank" rel="noopener" href="https://www.terra.security/blog/1leak-1password-autofill-leak">1Password autofill leaked name, email and partial card numbers</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50939439">讨论</a></h3><p>567 分 · 277 条评论 · terra.security · Hacker News</p>
+<p>1Password自动填充菜单泄露姓名、邮箱和卡号前后四位，邮箱泄露问题在默认设置下仍未修复。</p>
+<p><code>#infra</code> <code>#security</code></p>
+<h3 id="Magnolia-a-free-post-quantum-CA-operated-in-Europe-·-讨论"><a href="#Magnolia-a-free-post-quantum-CA-operated-in-Europe-·-讨论" class="headerlink" title="Magnolia, a free post-quantum CA operated in Europe · 讨论"></a><a target="_blank" rel="noopener" href="https://blog.magnolia-ca.eu/hello/">Magnolia, a free post-quantum CA operated in Europe</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50942178">讨论</a></h3><p>525 分 · 76 条评论 · blog.magnolia-ca.eu · Hacker News</p>
+<p>Geomys在欧洲运营免费的后量子证书颁发机构Magnolia，通过ACME提供Merkle Tree证书。</p>
+<p><code>#infra</code> <code>#security</code></p>
+<h3 id="Contabo-got-pwned-How-bad-is-it-They’d-like-to-know-too-·-讨论"><a href="#Contabo-got-pwned-How-bad-is-it-They’d-like-to-know-too-·-讨论" class="headerlink" title="Contabo got pwned. How bad is it? They’d like to know too · 讨论"></a><a target="_blank" rel="noopener" href="https://chalmovsky.com/posts/contabo">Contabo got pwned. How bad is it? They’d like to know too</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50951711">讨论</a></h3><p>305 分 · 78 条评论 · chalmovsky.com · Hacker News</p>
+<p>Contabo于11月遭入侵，33天后才通知用户服务器可能受影响，公司称无法确定数据是否被访问。</p>
+<p><code>#infra</code> <code>#security</code></p>
+<h3 id="Keycloak-authentication-bypass-account-takeover-vulnerability-·-讨论"><a href="#Keycloak-authentication-bypass-account-takeover-vulnerability-·-讨论" class="headerlink" title="Keycloak authentication bypass&#x2F;account takeover vulnerability · 讨论"></a><a target="_blank" rel="noopener" href="https://nvd.nist.gov/vuln/detail/cve-2026-127227">Keycloak authentication bypass&#x2F;account takeover vulnerability</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50942394">讨论</a></h3><p>466 分 · 145 条评论 · nvd.nist.gov · Hacker News</p>
+<p>Keycloak存在身份验证绕过或账户接管漏洞。</p>
+<p><code>#infra</code> <code>#security</code></p>
+<h3 id="My-first-hardware-project-in-Shenzhen-·-讨论"><a href="#My-first-hardware-project-in-Shenzhen-·-讨论" class="headerlink" title="My first hardware project in Shenzhen · 讨论"></a><a target="_blank" rel="noopener" href="https://livingmechanisms.com/blog/piaf-in-shenzhen/">My first hardware project in Shenzhen</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50946561">讨论</a></h3><p>317 分 · 130 条评论 · livingmechanisms.com · Hacker News</p>
+<p>作者在深圳参加Mushenzhen硬件活动，15天内用AI辅助完成带电子墨水屏的空气质量监测器。</p>
+<p><code>#infra</code> <code>#hardware</code></p>
+<h2 id="长文-观点"><a href="#长文-观点" class="headerlink" title="长文 &#x2F; 观点"></a>长文 &#x2F; 观点</h2><h3 id="Long-Live-Anna’s-Archive-·-讨论"><a href="#Long-Live-Anna’s-Archive-·-讨论" class="headerlink" title="Long Live Anna’s Archive · 讨论"></a><a target="_blank" rel="noopener" href="https://murugappan.com/long-live-annas-archive/">Long Live Anna’s Archive</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50951237">讨论</a></h3><p>1090 分 · 293 条评论 · murugappan.com · Hacker News</p>
+<p>Anna’s Archive因反盗版措施被迫下线，创作者被锁定服务器，作者批评反盗版法重公共访问轻AI公司侵权。</p>
+<p><code>#essay</code></p>
+<h3 id="Everything-Is-Shit-Now-·-讨论"><a href="#Everything-Is-Shit-Now-·-讨论" class="headerlink" title="Everything Is Shit Now · 讨论"></a><a target="_blank" rel="noopener" href="https://enshittification.peng.ly/">Everything Is Shit Now</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50950460">讨论</a></h3><p>795 分 · 469 条评论 · enshittification.peng.ly · Hacker News</p>
+<p>追踪各类服务的降级事件，包括Goodreads和Reddit关闭RSS、PlayStation撤回购买影片等。</p>
+<p><code>#essay</code></p>
+<h3 id="The-Hacker-News-community-in-your-city-·-讨论"><a href="#The-Hacker-News-community-in-your-city-·-讨论" class="headerlink" title="The Hacker News community in your city · 讨论"></a><a target="_blank" rel="noopener" href="https://meet.hn/">The Hacker News community in your city</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50947153">讨论</a></h3><p>818 分 · 274 条评论 · meet.hn · Hacker News</p>
+<p>通过地图图标查找所在城市的Hacker News社区成员，支持线下聚会并推特标记。</p>
+<p><code>#essay</code></p>
+<h3 id="Ask-HN-Should-HN-have-its-own-meet-page"><a href="#Ask-HN-Should-HN-have-its-own-meet-page" class="headerlink" title="Ask HN: Should HN have its own &#x2F;meet page?"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50950472">Ask HN: Should HN have its own &#x2F;meet page?</a></h3><p>304 分 · 132 条评论 · news.ycombinator.com · Hacker News</p>
+<p>讨论是否应在Hacker News上增加&#x2F;meet页面，以便用户线下相识，创作者回应社区反馈。</p>
+<p><code>#essay</code></p>
+<h3 id="The-irony-behind-Anna’s-Archive-shutdown-·-讨论"><a href="#The-irony-behind-Anna’s-Archive-shutdown-·-讨论" class="headerlink" title="The irony behind Anna’s Archive shutdown · 讨论"></a><a target="_blank" rel="noopener" href="https://carette.xyz/posts/money_vs_justice/">The irony behind Anna’s Archive shutdown</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50950493">讨论</a></h3><p>289 分 · 86 条评论 · carette.xyz · Hacker News</p>
+<p>Anna’s Archive因执法行动被锁服务器下线，文中对比了Aaron Swartz案及Meta盗用其库训练Llama。</p>
+<p><code>#essay</code></p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/ai/" rel="tag"># ai</a>
+              <a href="/tags/hardware/" rel="tag"># hardware</a>
+              <a href="/tags/infra/" rel="tag"># infra</a>
+              <a href="/tags/security/" rel="tag"># security</a>
+              <a href="/tags/oss/" rel="tag"># oss</a>
+              <a href="/tags/llm/" rel="tag"># llm</a>
+              <a href="/tags/release/" rel="tag"># release</a>
+              <a href="/tags/essay/" rel="tag"># essay</a>
+              <a href="/tags/video/" rel="tag"># video</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/19-morning" rel="prev" title="2026-12-19 · 财经早报">
+                  <i class="fa fa-angle-left"></i> 2026-12-19 · 财经早报
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/19-evening" rel="next" title="2026-12-19 · 财经晚报">
+                  2026-12-19 · 财经晚报 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">内容版权归原作者，此处仅聚合标题与链接</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
