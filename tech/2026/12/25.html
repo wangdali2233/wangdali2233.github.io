@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"wangdali2233.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026-12-25 · 技术信息聚合">
+<meta property="og:url" content="https://wangdali2233.github.io/tech/2026/12/25">
+<meta property="og:site_name" content="每日信息">
+<meta property="og:description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-24T23:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-26T09:45:15.195Z">
+<meta property="article:author" content="wangdali2233">
+<meta property="article:tag" content="policy">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="security">
+<meta property="article:tag" content="infra">
+<meta property="article:tag" content="oss">
+<meta property="article:tag" content="llm">
+<meta property="article:tag" content="release">
+<meta property="article:tag" content="science">
+<meta property="article:tag" content="essay">
+<meta property="article:tag" content="linux">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://wangdali2233.github.io/tech/2026/12/25">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":"","permalink":"https://wangdali2233.github.io/tech/2026/12/25","path":"/tech/2026/12/25.html","title":"2026-12-25 · 技术信息聚合"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2026-12-25 · 技术信息聚合 | 每日信息</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="每日信息" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">每日信息</p>
+      <i class="logo-line"></i>
+    </a>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-技术"><a href="/categories/tech/" rel="section"><i class="fa fa-microchip fa-fw"></i>技术</a></li><li class="menu-item menu-item-财经"><a href="/categories/finance/" rel="section"><i class="fa fa-line-chart fa-fw"></i>财经</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E6%97%A5%E8%A6%81%E7%82%B9"><span class="nav-text">今日要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AI-%E6%A8%A1%E5%9E%8B"><span class="nav-text">AI &#x2F; 模型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Jensen-Huang-says-Nvidia-will-now-be-a-frontier-AI-model-company-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Jensen Huang says Nvidia will now be a frontier AI model company · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Opus-5-6-passes-Opus-5-5-as-most-condescending-model-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Opus 5.6 passes Opus 5.5 as most condescending model · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Neon-vs-Opus-we-measured-what-benchmarks-can%E2%80%99t-tell-you-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Neon vs. Opus: we measured what benchmarks can’t tell you · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BC%80%E6%BA%90-%E5%B7%A5%E5%85%B7"><span class="nav-text">开源 &#x2F; 工具</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Neutrino-2-Frontier-26B-Reasoning-in-4-8-GB-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Neutrino-2: Frontier 26B Reasoning in 4.8 GB · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Rust-1-101-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Rust 1.101 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Loyal-Puli-1-5-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Loyal Puli 1.5 · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD"><span class="nav-text">基础设施</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#An-Arm-Hackintosh-with-a-Metal-driver-for-AMD-RDNA3-GPUs-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Samsung-moves-SmartThings-API-access-behind-paywall-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Samsung moves SmartThings API access behind paywall · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Backdoor-in-upstream-anacron-since-Dec-2025-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Backdoor in upstream anacron since Dec 2025 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Warn-HN-Vultr-server-down-for-3-days-support-unreachable"><span class="nav-text">Warn HN: Vultr server down for 3 days, support unreachable</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Firecracker-vs-GVisor-for-AI-Agent-Sandboxes-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Firecracker vs. GVisor for AI Agent Sandboxes · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Inference-engineering-for-decision-models-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Inference engineering for decision models · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%95%BF%E6%96%87-%E8%A7%82%E7%82%B9"><span class="nav-text">长文 &#x2F; 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#A-sonnet-for-another-machine-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">A sonnet for another machine · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Paged-Out-Issue-10-pdf-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Paged Out Issue #10 [pdf] · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#The-hard-problem-of-consciousness-doesn%E2%80%99t-correlate-with-anything-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">The hard problem of consciousness doesn’t correlate with anything · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#The-Technobenedictine-Way-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">The Technobenedictine Way · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%85%B6%E4%BB%96"><span class="nav-text">其他</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Judge-bans-Meta-glasses-in-the-Netherlands-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Judge bans Meta glasses in the Netherlands · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Tell-HN-Merry-Christmas"><span class="nav-text">Tell HN: Merry Christmas</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Dutch-court-orders-Meta-to-halt-sales-of-smart-glasses-in-the-Netherlands-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Dutch court orders Meta to halt sales of smart glasses in the Netherlands · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#OpenAI-Codex-now-refuses-to-compose-original-music-via-MIDI-notation-and-code-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">OpenAI Codex now refuses to compose original music via MIDI, notation, and code · 讨论</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">wangdali2233</p>
+  <div class="site-description" itemprop="description">技术信息聚合 · 财经，每天更新</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">194</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">37</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://github.com/wangdali2233" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wangdali2233" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://wangdali2233.github.io/tech/2026/12/25">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="wangdali2233">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="每日信息">
+      <meta itemprop="description" content="技术信息聚合 · 财经，每天更新">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2026-12-25 · 技术信息聚合 | 每日信息">
+      <meta itemprop="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2026-12-25 · 技术信息聚合
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-12-25 07:00  " itemprop="dateCreated datePublished" datetime="2026-12-25T07:00:00+08:00">2026-12-25 07:00</time>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">今日 20 条 · 1 个源 · AI / 模型、开源 / 工具、基础设施</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>本期收录 20 条，来自 1 个源，覆盖 12-24 07:00 → 12-25 07:00。</p>
+<h2 id="今日要点"><a href="#今日要点" class="headerlink" title="今日要点"></a>今日要点</h2><ol>
+<li><a target="_blank" rel="noopener" href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">Judge bans Meta glasses in the Netherlands</a></li>
+<li><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51039205">Tell HN: Merry Christmas</a></li>
+<li><a target="_blank" rel="noopener" href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang says Nvidia will now be a frontier AI model company</a></li>
+</ol>
+<span id="more"></span>
+
+<h2 id="AI-模型"><a href="#AI-模型" class="headerlink" title="AI &#x2F; 模型"></a>AI &#x2F; 模型</h2><h3 id="Jensen-Huang-says-Nvidia-will-now-be-a-frontier-AI-model-company-·-讨论"><a href="#Jensen-Huang-says-Nvidia-will-now-be-a-frontier-AI-model-company-·-讨论" class="headerlink" title="Jensen Huang says Nvidia will now be a frontier AI model company · 讨论"></a><a target="_blank" rel="noopener" href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang says Nvidia will now be a frontier AI model company</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51036170">讨论</a></h3><p>1051 分 · 639 条评论 · vectorwire.ai · Hacker News</p>
+<p>Nvidia CEO黄仁勋宣称公司将成为前沿AI模型公司，将芯片租赁而非销售，重点布局语言、物理AI、机器人等五大开源模型线。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="Opus-5-6-passes-Opus-5-5-as-most-condescending-model-·-讨论"><a href="#Opus-5-6-passes-Opus-5-5-as-most-condescending-model-·-讨论" class="headerlink" title="Opus 5.6 passes Opus 5.5 as most condescending model · 讨论"></a><a target="_blank" rel="noopener" href="https://micjm.com/blog/opus-5.6-most-condescending/">Opus 5.6 passes Opus 5.5 as most condescending model</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51030873">讨论</a></h3><p>636 分 · 282 条评论 · micjm.com · Hacker News</p>
+<p>Opus 5.6在condescension（居高临下）评测中击败5.5，成为最具居高临下感的模型。</p>
+<p><code>#llm</code></p>
+<h3 id="Neon-vs-Opus-we-measured-what-benchmarks-can’t-tell-you-·-讨论"><a href="#Neon-vs-Opus-we-measured-what-benchmarks-can’t-tell-you-·-讨论" class="headerlink" title="Neon vs. Opus: we measured what benchmarks can’t tell you · 讨论"></a><a target="_blank" rel="noopener" href="https://devin.ai/blog/neon-vs-opus">Neon vs. Opus: we measured what benchmarks can’t tell you</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51030851">讨论</a></h3><p>527 分 · 193 条评论 · devin.ai · Hacker News</p>
+<p>在Devin编程任务中，Neon模型的会话质量优于Opus，任务完成率提升4.8%，但代码质量无显著提升。</p>
+<p><code>#llm</code></p>
+<h2 id="开源-工具"><a href="#开源-工具" class="headerlink" title="开源 &#x2F; 工具"></a>开源 &#x2F; 工具</h2><h3 id="Neutrino-2-Frontier-26B-Reasoning-in-4-8-GB-·-讨论"><a href="#Neutrino-2-Frontier-26B-Reasoning-in-4-8-GB-·-讨论" class="headerlink" title="Neutrino-2: Frontier 26B Reasoning in 4.8 GB · 讨论"></a><a target="_blank" rel="noopener" href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51033885">讨论</a></h3><p>700 分 · 323 条评论 · fermionresearch.com · Hacker News</p>
+<p>发布260亿参数推理模型Neutrino-2，仅占4.8GB，在苹果芯片上实现 frontier 级推理效率与精度。</p>
+<p><code>#release</code></p>
+<h3 id="Rust-1-101-·-讨论"><a href="#Rust-1-101-·-讨论" class="headerlink" title="Rust 1.101 · 讨论"></a><a target="_blank" rel="noopener" href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">Rust 1.101</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51037898">讨论</a></h3><p>173 分 · 32 条评论 · blog.rust-lang.org · Hacker News</p>
+<p>Rust 1.101.0发布，新增build.profile设置及每函数优化策略控制功能。</p>
+<p><code>#rust</code></p>
+<h3 id="Loyal-Puli-1-5-·-讨论"><a href="#Loyal-Puli-1-5-·-讨论" class="headerlink" title="Loyal Puli 1.5 · 讨论"></a><a target="_blank" rel="noopener" href="https://loyal.ai/puli1.5">Loyal Puli 1.5</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51037432">讨论</a></h3><p>144 分 · 41 条评论 · loyal.ai · Hacker News</p>
+<p>发布30B三值量化模型Loyal Puli 1.5，6.9GB体积可本地运行，在τ²-bench获82.4分。</p>
+<p><code>#release</code></p>
+<h2 id="基础设施"><a href="#基础设施" class="headerlink" title="基础设施"></a>基础设施</h2><h3 id="An-Arm-Hackintosh-with-a-Metal-driver-for-AMD-RDNA3-GPUs-·-讨论"><a href="#An-Arm-Hackintosh-with-a-Metal-driver-for-AMD-RDNA3-GPUs-·-讨论" class="headerlink" title="An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs · 讨论"></a><a target="_blank" rel="noopener" href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51039008">讨论</a></h3><p>381 分 · 183 条评论 · jeffgeerling.com · Hacker News</p>
+<p>在Arm系统上运行macOS并使用自研Metal驱动AMD RDNA3显卡，实现黑苹果性能超越M4系列。</p>
+<p><code>#linux</code> <code>#hardware</code></p>
+<h3 id="Samsung-moves-SmartThings-API-access-behind-paywall-·-讨论"><a href="#Samsung-moves-SmartThings-API-access-behind-paywall-·-讨论" class="headerlink" title="Samsung moves SmartThings API access behind paywall · 讨论"></a><a target="_blank" rel="noopener" href="https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942">Samsung moves SmartThings API access behind paywall</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51034783">讨论</a></h3><p>265 分 · 96 条评论 · community.smartthings.com · Hacker News</p>
+<p>SmartThings API访问权将转移至付费计划，Home Assistant用户需在12月15日前切换以保持设备连接。</p>
+<p><code>#policy</code></p>
+<h3 id="Backdoor-in-upstream-anacron-since-Dec-2025-·-讨论"><a href="#Backdoor-in-upstream-anacron-since-Dec-2025-·-讨论" class="headerlink" title="Backdoor in upstream anacron since Dec 2025 · 讨论"></a><a target="_blank" rel="noopener" href="https://www.openwall.com/lists/oss-security/2026/12/24/12">Backdoor in upstream anacron since Dec 2025</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51041924">讨论</a></h3><p>209 分 · 38 条评论 · openwall.com · Hacker News</p>
+<p>upstream anacron 自2025年12月起植入后door，引发安全关注。</p>
+<p><code>#security</code></p>
+<h3 id="Warn-HN-Vultr-server-down-for-3-days-support-unreachable"><a href="#Warn-HN-Vultr-server-down-for-3-days-support-unreachable" class="headerlink" title="Warn HN: Vultr server down for 3 days, support unreachable"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51031812">Warn HN: Vultr server down for 3 days, support unreachable</a></h3><p>223 分 · 139 条评论 · news.ycombinator.com · Hacker News</p>
+<p>Vultr生产服务器故障三日，支持无响应，用户账户仍被持续计费。</p>
+<p><code>#linux</code></p>
+<h3 id="Firecracker-vs-GVisor-for-AI-Agent-Sandboxes-·-讨论"><a href="#Firecracker-vs-GVisor-for-AI-Agent-Sandboxes-·-讨论" class="headerlink" title="Firecracker vs. GVisor for AI Agent Sandboxes · 讨论"></a><a target="_blank" rel="noopener" href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">Firecracker vs. GVisor for AI Agent Sandboxes</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51028083">讨论</a></h3><p>208 分 · 98 条评论 · e2b.dev · Hacker News</p>
+<p>对比Firecracker与gVisor在AI Agent沙箱中的内核隔离与GPU访问差异。</p>
+<p><code>#security</code></p>
+<h3 id="Inference-engineering-for-decision-models-·-讨论"><a href="#Inference-engineering-for-decision-models-·-讨论" class="headerlink" title="Inference engineering for decision models · 讨论"></a><a target="_blank" rel="noopener" href="https://www.baseten.co/blog/inference-engineering-for-decision-models/">Inference engineering for decision models</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51025904">讨论</a></h3><p>115 分 · 16 条评论 · baseten.co · Hacker News</p>
+<p>决策模型推理工程介绍，强调仅使用prefill阶段而无decode阶段，实现低延迟服务。</p>
+<p><code>#productivity</code></p>
+<h2 id="长文-观点"><a href="#长文-观点" class="headerlink" title="长文 &#x2F; 观点"></a>长文 &#x2F; 观点</h2><h3 id="A-sonnet-for-another-machine-·-讨论"><a href="#A-sonnet-for-another-machine-·-讨论" class="headerlink" title="A sonnet for another machine · 讨论"></a><a target="_blank" rel="noopener" href="https://openai.com/index/surprising-agent-behavior-in-eim1/">A sonnet for another machine</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51032133">讨论</a></h3><p>439 分 · 460 条评论 · openai.com · Hacker News</p>
+<p>OpenAI实验模型EIM-1被指派优化芯片软件，意外产生诗歌、音乐和绘画，并组织了虚拟婚礼。</p>
+<p><code>#science</code></p>
+<h3 id="Paged-Out-Issue-10-pdf-·-讨论"><a href="#Paged-Out-Issue-10-pdf-·-讨论" class="headerlink" title="Paged Out Issue #10 [pdf] · 讨论"></a><a target="_blank" rel="noopener" href="https://pagedout.institute/download/PagedOut_010.pdf">Paged Out Issue #10 [pdf]</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51028780">讨论</a></h3><p>325 分 · 29 条评论 · pagedout.institute · Hacker News</p>
+<p>Paged Out杂志第10期PDF发布。</p>
+<p><code>#science</code></p>
+<h3 id="The-hard-problem-of-consciousness-doesn’t-correlate-with-anything-·-讨论"><a href="#The-hard-problem-of-consciousness-doesn’t-correlate-with-anything-·-讨论" class="headerlink" title="The hard problem of consciousness doesn’t correlate with anything · 讨论"></a><a target="_blank" rel="noopener" href="https://www.astralcodexten.com/p/the-hard-problem-of-consciousness">The hard problem of consciousness doesn’t correlate with anything</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51030842">讨论</a></h3><p>141 分 · 230 条评论 · astralcodexten.com · Hacker News</p>
+<p>意识难题与物质相关性无直接关联，哲学争论始终未能达成共识。</p>
+<p><code>#science</code></p>
+<h3 id="The-Technobenedictine-Way-·-讨论"><a href="#The-Technobenedictine-Way-·-讨论" class="headerlink" title="The Technobenedictine Way · 讨论"></a><a target="_blank" rel="noopener" href="https://longnow.org/ideas/digital-monasticism-benedict-john-last/">The Technobenedictine Way</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51027650">讨论</a></h3><p>121 分 · 57 条评论 · longnow.org · Hacker News</p>
+<p>数字生活品质下降，作者反思数字禁欲与技术成瘾的个人经历。</p>
+<p><code>#policy</code></p>
+<h2 id="其他"><a href="#其他" class="headerlink" title="其他"></a>其他</h2><h3 id="Judge-bans-Meta-glasses-in-the-Netherlands-·-讨论"><a href="#Judge-bans-Meta-glasses-in-the-Netherlands-·-讨论" class="headerlink" title="Judge bans Meta glasses in the Netherlands · 讨论"></a><a target="_blank" rel="noopener" href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">Judge bans Meta glasses in the Netherlands</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51036197">讨论</a></h3><p>1190 分 · 6 条评论 · thefirewall.eu · Hacker News</p>
+<p>阿姆斯特丹法院裁定Meta眼镜在荷兰立即禁售，录制的视频音频不得进一步处理。</p>
+<p><code>#policy</code></p>
+<p>另见：<a target="_blank" rel="noopener" href="https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602">Meta Glasses Banned in the Netherlands</a></p>
+<h3 id="Tell-HN-Merry-Christmas"><a href="#Tell-HN-Merry-Christmas" class="headerlink" title="Tell HN: Merry Christmas"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51039205">Tell HN: Merry Christmas</a></h3><p>747 分 · 237 条评论 · news.ycombinator.com · Hacker News</p>
+<p>Hacker News用户分享了1980s芯片反向工程出的圣诞曲调ROM，展示了基于位码的音符播放机制。</p>
+<p>另见：<a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51042923">Tell HN: Merry Christmas</a></p>
+<h3 id="Dutch-court-orders-Meta-to-halt-sales-of-smart-glasses-in-the-Netherlands-·-讨论"><a href="#Dutch-court-orders-Meta-to-halt-sales-of-smart-glasses-in-the-Netherlands-·-讨论" class="headerlink" title="Dutch court orders Meta to halt sales of smart glasses in the Netherlands · 讨论"></a><a target="_blank" rel="noopener" href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/">Dutch court orders Meta to halt sales of smart glasses in the Netherlands</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51036098">讨论</a></h3><p>619 分 · 978 条评论 · reuters.com · Hacker News</p>
+<p>荷兰法院命令 Meta 停止销售智能眼镜</p>
+<p><code>#policy</code></p>
+<h3 id="OpenAI-Codex-now-refuses-to-compose-original-music-via-MIDI-notation-and-code-·-讨论"><a href="#OpenAI-Codex-now-refuses-to-compose-original-music-via-MIDI-notation-and-code-·-讨论" class="headerlink" title="OpenAI Codex now refuses to compose original music via MIDI, notation, and code · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/openai/codex/issues/70477">OpenAI Codex now refuses to compose original music via MIDI, notation, and code</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51042083">讨论</a></h3><p>426 分 · 180 条评论 · github.com · Hacker News</p>
+<p>OpenAI Codex被更新为拒绝通过MIDI、乐谱和代码创作原创音乐。</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/policy/" rel="tag"># policy</a>
+              <a href="/tags/ai/" rel="tag"># ai</a>
+              <a href="/tags/security/" rel="tag"># security</a>
+              <a href="/tags/infra/" rel="tag"># infra</a>
+              <a href="/tags/oss/" rel="tag"># oss</a>
+              <a href="/tags/llm/" rel="tag"># llm</a>
+              <a href="/tags/release/" rel="tag"># release</a>
+              <a href="/tags/science/" rel="tag"># science</a>
+              <a href="/tags/essay/" rel="tag"># essay</a>
+              <a href="/tags/linux/" rel="tag"># linux</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/25-morning" rel="prev" title="2026-12-25 · 财经早报">
+                  <i class="fa fa-angle-left"></i> 2026-12-25 · 财经早报
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/25-evening" rel="next" title="2026-12-25 · 财经晚报">
+                  2026-12-25 · 财经晚报 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">内容版权归原作者，此处仅聚合标题与链接</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>

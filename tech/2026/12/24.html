@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"wangdali2233.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026-12-24 · 技术信息聚合">
+<meta property="og:url" content="https://wangdali2233.github.io/tech/2026/12/24">
+<meta property="og:site_name" content="每日信息">
+<meta property="og:description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-23T23:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-26T09:45:15.195Z">
+<meta property="article:author" content="wangdali2233">
+<meta property="article:tag" content="policy">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="business">
+<meta property="article:tag" content="security">
+<meta property="article:tag" content="infra">
+<meta property="article:tag" content="oss">
+<meta property="article:tag" content="llm">
+<meta property="article:tag" content="agents">
+<meta property="article:tag" content="rust">
+<meta property="article:tag" content="essay">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://wangdali2233.github.io/tech/2026/12/24">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":"","permalink":"https://wangdali2233.github.io/tech/2026/12/24","path":"/tech/2026/12/24.html","title":"2026-12-24 · 技术信息聚合"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2026-12-24 · 技术信息聚合 | 每日信息</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="每日信息" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">每日信息</p>
+      <i class="logo-line"></i>
+    </a>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-技术"><a href="/categories/tech/" rel="section"><i class="fa fa-microchip fa-fw"></i>技术</a></li><li class="menu-item menu-item-财经"><a href="/categories/finance/" rel="section"><i class="fa fa-line-chart fa-fw"></i>财经</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E6%97%A5%E8%A6%81%E7%82%B9"><span class="nav-text">今日要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AI-%E6%A8%A1%E5%9E%8B"><span class="nav-text">AI &#x2F; 模型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Tell-HN-Claude-is-stopping-my-everything"><span class="nav-text">Tell HN: Claude is stopping my everything</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Tell-HN-OpenAI-is-nerfing-their-models-too-even-with-Daybreak"><span class="nav-text">Tell HN: OpenAI is nerfing their models too, even with Daybreak</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#GLM-5-4-Weights-Released-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">GLM-5.4 Weights Released · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Cloudflare%E2%80%99s-Responsible-AI-page-stops-saying-they-don%E2%80%99t-train-LLMs-on-your-data"><span class="nav-text">Cloudflare’s Responsible AI page stops saying they don’t train LLMs on your data</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Moonshot-Kimi-3-2-Flash-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Moonshot Kimi 3.2 Flash · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Google-got-Gemini-back-to-the-frontier-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Google got Gemini back to the frontier · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Mistral-launching-new-Max-Tier-1-8k-in-Vibe-usage-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Mistral launching new Max-Tier: $1.8k in Vibe usage · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BC%80%E6%BA%90-%E5%B7%A5%E5%85%B7"><span class="nav-text">开源 &#x2F; 工具</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Shellvetica-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Shellvetica · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#The-Blood-programming-language-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">The Blood programming language · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Show-HN-Inferrax-%E2%80%93-Rust-and-Metal-4-1-LLM-engine-running-95B-MoE-in-23-GiB-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Beating-optimized-CUDA-with-ordinary-Rust-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Beating optimized CUDA with ordinary Rust · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Rattle-Anthropic%E2%80%99s-new-language-70-from-open-source-under-6-net-new-code-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Rattle, Anthropic’s new language: 70% from open source, under 6% net-new code? · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD"><span class="nav-text">基础设施</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#UTM-5-brings-snapshots-and-disposable-VMs-to-Apple-Virtualization-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">UTM 5 brings snapshots and disposable VMs to Apple Virtualization · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Forgejo-repo-on-Codeberg-potentially-compromised-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Forgejo repo on Codeberg potentially compromised · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%95%BF%E6%96%87-%E8%A7%82%E7%82%B9"><span class="nav-text">长文 &#x2F; 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Ask-HN-Will-%E2%80%9CAI-Safety-and-Guardrails%E2%80%9D-ultimately-lead-us-to-a-dystopia"><span class="nav-text">Ask HN: Will “AI Safety and Guardrails” ultimately lead us to a dystopia?</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%85%B6%E4%BB%96"><span class="nav-text">其他</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Undocumented-Hacker-News-Features-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Undocumented Hacker News Features · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Clint-Eastwood-has-died-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Clint Eastwood has died · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Starship-Caught-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Starship Caught · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Show-HN-Tracking-HN-sentiment-on-AI-labs-and-their-models-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Show HN: Tracking HN sentiment on AI labs and their models · 讨论</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">wangdali2233</p>
+  <div class="site-description" itemprop="description">技术信息聚合 · 财经，每天更新</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">194</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">37</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://github.com/wangdali2233" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wangdali2233" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://wangdali2233.github.io/tech/2026/12/24">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="wangdali2233">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="每日信息">
+      <meta itemprop="description" content="技术信息聚合 · 财经，每天更新">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2026-12-24 · 技术信息聚合 | 每日信息">
+      <meta itemprop="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2026-12-24 · 技术信息聚合
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-12-24 07:00  " itemprop="dateCreated datePublished" datetime="2026-12-24T07:00:00+08:00">2026-12-24 07:00</time>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">今日 20 条 · 1 个源 · AI / 模型、开源 / 工具、基础设施</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>本期收录 20 条，来自 1 个源，覆盖 12-23 07:00 → 12-24 07:00。</p>
+<h2 id="今日要点"><a href="#今日要点" class="headerlink" title="今日要点"></a>今日要点</h2><ol>
+<li><a target="_blank" rel="noopener" href="https://eieio.games/shellvetica/">Shellvetica</a></li>
+<li><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51019938">Tell HN: Claude is stopping my everything</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a></li>
+</ol>
+<span id="more"></span>
+
+<h2 id="AI-模型"><a href="#AI-模型" class="headerlink" title="AI &#x2F; 模型"></a>AI &#x2F; 模型</h2><h3 id="Tell-HN-Claude-is-stopping-my-everything"><a href="#Tell-HN-Claude-is-stopping-my-everything" class="headerlink" title="Tell HN: Claude is stopping my everything"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51019938">Tell HN: Claude is stopping my everything</a></h3><p>1573 分 · 703 条评论 · news.ycombinator.com · Hacker News</p>
+<p>用户因 Claude 限制协议模糊测试等操作，决定放弃并转向开源权重模型。</p>
+<p><code>#agents</code> <code>#llm</code></p>
+<h3 id="Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails-·-讨论"><a href="#Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails-·-讨论" class="headerlink" title="Claude 5.6 kills guaranteed JSON outputs and bills you when it fails · 讨论"></a><a target="_blank" rel="noopener" href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51022703">讨论</a></h3><p>564 分 · 184 条评论 · notebookcheck.net · Hacker News</p>
+<p>Claude 5.6 取消结构化输出保证，失败时 API 仍报成功，SDK 不自动重试。</p>
+<p><code>#llm</code> <code>#security</code></p>
+<h3 id="Tell-HN-OpenAI-is-nerfing-their-models-too-even-with-Daybreak"><a href="#Tell-HN-OpenAI-is-nerfing-their-models-too-even-with-Daybreak" class="headerlink" title="Tell HN: OpenAI is nerfing their models too, even with Daybreak"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51027707">Tell HN: OpenAI is nerfing their models too, even with Daybreak</a></h3><p>312 分 · 138 条评论 · news.ycombinator.com · Hacker News</p>
+<p>OpenAI Daybreak 模型在 CTF 加密挑战中拒绝协助，表现出能力被削弱。</p>
+<p><code>#llm</code></p>
+<h3 id="GLM-5-4-Weights-Released-·-讨论"><a href="#GLM-5-4-Weights-Released-·-讨论" class="headerlink" title="GLM-5.4 Weights Released · 讨论"></a><a target="_blank" rel="noopener" href="https://huggingface.co/zai-org/GLM-5.4">GLM-5.4 Weights Released</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51023701">讨论</a></h3><p>328 分 · 64 条评论 · huggingface.co · Hacker News</p>
+<p>GLM-5.4 权重已发布，可在 Hugging Face 托管计算上运行并获取结果。</p>
+<p><code>#llm</code></p>
+<h3 id="Cloudflare’s-Responsible-AI-page-stops-saying-they-don’t-train-LLMs-on-your-data"><a href="#Cloudflare’s-Responsible-AI-page-stops-saying-they-don’t-train-LLMs-on-your-data" class="headerlink" title="Cloudflare’s Responsible AI page stops saying they don’t train LLMs on your data"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51016411">Cloudflare’s Responsible AI page stops saying they don’t train LLMs on your data</a></h3><p>808 分 · 105 条评论 · news.ycombinator.com · Hacker News</p>
+<p>Cloudflare 负责任 AI 页面删除了不自行训练 LLM、客户数据不用于训练的表述。</p>
+<p><code>#security</code> <code>#policy</code></p>
+<h3 id="Moonshot-Kimi-3-2-Flash-·-讨论"><a href="#Moonshot-Kimi-3-2-Flash-·-讨论" class="headerlink" title="Moonshot Kimi 3.2 Flash · 讨论"></a><a target="_blank" rel="noopener" href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Moonshot Kimi 3.2 Flash</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51019176">讨论</a></h3><p>467 分 · 156 条评论 · platform.kimi.ai · Hacker News</p>
+<p>正文仅提及用于发现页面，未介绍 Kimi 3.2 Flash 具体内容。</p>
+<p><code>#llm</code></p>
+<h3 id="Google-got-Gemini-back-to-the-frontier-·-讨论"><a href="#Google-got-Gemini-back-to-the-frontier-·-讨论" class="headerlink" title="Google got Gemini back to the frontier · 讨论"></a><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/">Google got Gemini back to the frontier</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51012173">讨论</a></h3><p>479 分 · 249 条评论 · blog.google · Hacker News</p>
+<p>文章讲述 Google 如何让 Gemini 重返模型前沿。</p>
+<p><code>#llm</code></p>
+<h3 id="Mistral-launching-new-Max-Tier-1-8k-in-Vibe-usage-·-讨论"><a href="#Mistral-launching-new-Max-Tier-1-8k-in-Vibe-usage-·-讨论" class="headerlink" title="Mistral launching new Max-Tier: $1.8k in Vibe usage · 讨论"></a><a target="_blank" rel="noopener" href="https://mistral.ai/pricing/">Mistral launching new Max-Tier: $1.8k in Vibe usage</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51014479">讨论</a></h3><p>398 分 · 122 条评论 · mistral.ai · Hacker News</p>
+<p>Mistral 推出 Max-Tier，提供全天候 Vibe 编码访问，受公平使用限制，所有模型按量付费。</p>
+<p><code>#business</code></p>
+<h2 id="开源-工具"><a href="#开源-工具" class="headerlink" title="开源 &#x2F; 工具"></a>开源 &#x2F; 工具</h2><h3 id="Shellvetica-·-讨论"><a href="#Shellvetica-·-讨论" class="headerlink" title="Shellvetica · 讨论"></a><a target="_blank" rel="noopener" href="https://eieio.games/shellvetica/">Shellvetica</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51025885">讨论</a></h3><p>870 分 · 126 条评论 · eieio.games · Hacker News</p>
+<p>Shellvetica 是可在字体中运行的类 Unix 操作系统，支持基础数据处理和文本编辑。</p>
+<p><code>#rust</code></p>
+<h3 id="The-Blood-programming-language-·-讨论"><a href="#The-Blood-programming-language-·-讨论" class="headerlink" title="The Blood programming language · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/anomalyco/blood">The Blood programming language</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51013015">讨论</a></h3><p>598 分 · 309 条评论 · github.com · Hacker News</p>
+<p>Blood 是一门编程语言，正文未展开其具体特性。</p>
+<h3 id="Show-HN-Inferrax-–-Rust-and-Metal-4-1-LLM-engine-running-95B-MoE-in-23-GiB-·-讨论"><a href="#Show-HN-Inferrax-–-Rust-and-Metal-4-1-LLM-engine-running-95B-MoE-in-23-GiB-·-讨论" class="headerlink" title="Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/erfanzar/inferrex">Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51022963">讨论</a></h3><p>293 分 · 84 条评论 · github.com · Hacker News</p>
+<p>Inferrax 是用 Rust 和 Metal 编写的 LLM 引擎，在 23 GiB 显存中运行 95B MoE 模型。</p>
+<p><code>#rust</code> <code>#hardware</code></p>
+<h3 id="Beating-optimized-CUDA-with-ordinary-Rust-·-讨论"><a href="#Beating-optimized-CUDA-with-ordinary-Rust-·-讨论" class="headerlink" title="Beating optimized CUDA with ordinary Rust · 讨论"></a><a target="_blank" rel="noopener" href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">Beating optimized CUDA with ordinary Rust</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51025260">讨论</a></h3><p>272 分 · 111 条评论 · vectorware.com · Hacker News</p>
+<p>VectorWare 证明普通 Rust 代码可在 GPU 性能上超越优化后的 CUDA。</p>
+<p><code>#rust</code></p>
+<h3 id="Rattle-Anthropic’s-new-language-70-from-open-source-under-6-net-new-code-·-讨论"><a href="#Rattle-Anthropic’s-new-language-70-from-open-source-under-6-net-new-code-·-讨论" class="headerlink" title="Rattle, Anthropic’s new language: 70% from open source, under 6% net-new code? · 讨论"></a><a target="_blank" rel="noopener" href="https://www.garygitton.com/notes/rattle-lineage-audit">Rattle, Anthropic’s new language: 70% from open source, under 6% net-new code?</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51010508">讨论</a></h3><p>237 分 · 100 条评论 · garygitton.com · Hacker News</p>
+<p>审计显示 Anthropic Rattle 仓库 70.3% 来自开源移植与形式化规范，29.7% 为新增证明和测试。</p>
+<p><code>#llm</code></p>
+<h2 id="基础设施"><a href="#基础设施" class="headerlink" title="基础设施"></a>基础设施</h2><h3 id="UTM-5-brings-snapshots-and-disposable-VMs-to-Apple-Virtualization-·-讨论"><a href="#UTM-5-brings-snapshots-and-disposable-VMs-to-Apple-Virtualization-·-讨论" class="headerlink" title="UTM 5 brings snapshots and disposable VMs to Apple Virtualization · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/utmapp/UTM/releases/tag/v5.0.8">UTM 5 brings snapshots and disposable VMs to Apple Virtualization</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51018472">讨论</a></h3><p>349 分 · 50 条评论 · github.com · Hacker News</p>
+<p>UTM 5 为 Apple 虚拟化带来快照和一次性虚拟机，并邀请在 GitHub 报告未列出的 Bug。</p>
+<p><code>#linux</code></p>
+<h3 id="Forgejo-repo-on-Codeberg-potentially-compromised-·-讨论"><a href="#Forgejo-repo-on-Codeberg-potentially-compromised-·-讨论" class="headerlink" title="Forgejo repo on Codeberg potentially compromised · 讨论"></a><a target="_blank" rel="noopener" href="https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047">Forgejo repo on Codeberg potentially compromised</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51011081">讨论</a></h3><p>177 分 · 195 条评论 · codeberg.org · Hacker News</p>
+<p>Codeberg 上 Forgejo 仓库可能被攻破，页面显示机器人检查重定向提示。</p>
+<p><code>#security</code></p>
+<h2 id="长文-观点"><a href="#长文-观点" class="headerlink" title="长文 &#x2F; 观点"></a>长文 &#x2F; 观点</h2><h3 id="Ask-HN-Will-“AI-Safety-and-Guardrails”-ultimately-lead-us-to-a-dystopia"><a href="#Ask-HN-Will-“AI-Safety-and-Guardrails”-ultimately-lead-us-to-a-dystopia" class="headerlink" title="Ask HN: Will “AI Safety and Guardrails” ultimately lead us to a dystopia?"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51020354">Ask HN: Will “AI Safety and Guardrails” ultimately lead us to a dystopia?</a></h3><p>512 分 · 417 条评论 · news.ycombinator.com · Hacker News</p>
+<p>发帖人担忧 AI 安全与护栏可能导致 AI 成为唯一接口并走向集中化的反乌托邦。</p>
+<p><code>#policy</code></p>
+<h2 id="其他"><a href="#其他" class="headerlink" title="其他"></a>其他</h2><h3 id="Undocumented-Hacker-News-Features-·-讨论"><a href="#Undocumented-Hacker-News-Features-·-讨论" class="headerlink" title="Undocumented Hacker News Features · 讨论"></a><a target="_blank" rel="noopener" href="https://github.com/minimaxir/hacker-news-undocumented">Undocumented Hacker News Features</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51022690">讨论</a></h3><p>524 分 · 158 条评论 · github.com · Hacker News</p>
+<p>正文仅包含登录会话提示，未披露具体未文档化功能。</p>
+<h3 id="Clint-Eastwood-has-died-·-讨论"><a href="#Clint-Eastwood-has-died-·-讨论" class="headerlink" title="Clint Eastwood has died · 讨论"></a><a target="_blank" rel="noopener" href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">Clint Eastwood has died</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51017091">讨论</a></h3><p>895 分 · 210 条评论 · nytimes.com · Hacker News</p>
+<p>克林特·伊斯特伍德去世。</p>
+<h3 id="Starship-Caught-·-讨论"><a href="#Starship-Caught-·-讨论" class="headerlink" title="Starship Caught · 讨论"></a><a target="_blank" rel="noopener" href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Starship Caught</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51012156">讨论</a></h3><p>1668 分 · 994 条评论 · space.com · Hacker News</p>
+<p>SpaceX 星舰第 16 次飞行实现塔架捕获双着陆成功。</p>
+<h3 id="Show-HN-Tracking-HN-sentiment-on-AI-labs-and-their-models-·-讨论"><a href="#Show-HN-Tracking-HN-sentiment-on-AI-labs-and-their-models-·-讨论" class="headerlink" title="Show HN: Tracking HN sentiment on AI labs and their models · 讨论"></a><a target="_blank" rel="noopener" href="https://www.adriankrebs.ch/hn-lab-sentiment/">Show HN: Tracking HN sentiment on AI labs and their models</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51026332">讨论</a></h3><p>303 分 · 150 条评论 · adriankrebs.ch · Hacker News</p>
+<p>该项目追踪 Hacker News 上对 AI 实验室及其模型的赞扬与批评比例。</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/policy/" rel="tag"># policy</a>
+              <a href="/tags/ai/" rel="tag"># ai</a>
+              <a href="/tags/business/" rel="tag"># business</a>
+              <a href="/tags/security/" rel="tag"># security</a>
+              <a href="/tags/infra/" rel="tag"># infra</a>
+              <a href="/tags/oss/" rel="tag"># oss</a>
+              <a href="/tags/llm/" rel="tag"># llm</a>
+              <a href="/tags/agents/" rel="tag"># agents</a>
+              <a href="/tags/rust/" rel="tag"># rust</a>
+              <a href="/tags/essay/" rel="tag"># essay</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/24-morning" rel="prev" title="2026-12-24 · 财经早报">
+                  <i class="fa fa-angle-left"></i> 2026-12-24 · 财经早报
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/24-evening" rel="next" title="2026-12-24 · 财经晚报">
+                  2026-12-24 · 财经晚报 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">内容版权归原作者，此处仅聚合标题与链接</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
