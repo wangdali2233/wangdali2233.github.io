@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"wangdali2233.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026-12-28 · 技术信息聚合">
+<meta property="og:url" content="https://wangdali2233.github.io/tech/2026/12/28">
+<meta property="og:site_name" content="每日信息">
+<meta property="og:description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-27T23:00:00.000Z">
+<meta property="article:modified_time" content="2027-01-02T09:45:09.349Z">
+<meta property="article:author" content="wangdali2233">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="security">
+<meta property="article:tag" content="infra">
+<meta property="article:tag" content="oss">
+<meta property="article:tag" content="llm">
+<meta property="article:tag" content="release">
+<meta property="article:tag" content="essay">
+<meta property="article:tag" content="linux">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://wangdali2233.github.io/tech/2026/12/28">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":"","permalink":"https://wangdali2233.github.io/tech/2026/12/28","path":"/tech/2026/12/28.html","title":"2026-12-28 · 技术信息聚合"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2026-12-28 · 技术信息聚合 | 每日信息</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="每日信息" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">每日信息</p>
+      <i class="logo-line"></i>
+    </a>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-技术"><a href="/categories/tech/" rel="section"><i class="fa fa-microchip fa-fw"></i>技术</a></li><li class="menu-item menu-item-财经"><a href="/categories/finance/" rel="section"><i class="fa fa-line-chart fa-fw"></i>财经</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E6%97%A5%E8%A6%81%E7%82%B9"><span class="nav-text">今日要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AI-%E6%A8%A1%E5%9E%8B"><span class="nav-text">AI &#x2F; 模型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#JSON-Huang-an-algorithm-for-parsing-JSON-on-GPUs-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">JSON Huang: an algorithm for parsing JSON on GPUs · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Nvidia%E2%80%99s-AI-chips-use-6%E2%80%939-of-world-EUV-capacity-up-from-1-in-2023-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Nvidia’s AI chips use 6–9% of world EUV capacity, up from 1% in 2023 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#C-C-Faster-Than-Light-Compiler-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">C&#x2F;C++: Faster Than Light Compiler · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Dedicated-Cryptanalysis-Safeguards-for-Gemini-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Dedicated Cryptanalysis Safeguards for Gemini · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Is-buffer-overflow-detection-already-clean-in-Qwen3-32B-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Is buffer overflow detection already clean in Qwen3-32B? · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Intel-GPU-D270-Software-Ready-for-Evolving-AI-Models-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Intel GPU D270: Software Ready for Evolving AI Models · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BC%80%E6%BA%90-%E5%B7%A5%E5%85%B7"><span class="nav-text">开源 &#x2F; 工具</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Asahi-Linux-Progress-Linux-7-4-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Asahi Linux Progress Linux 7.4 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Tinyapps-org-catalog-of"><span class="nav-text">Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Dav1d-1-6-0-Concorde-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Dav1d 1.6.0 Concorde · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Windows-3-1-source-code-leaked-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Windows 3.1 source code leaked · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD"><span class="nav-text">基础设施</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#New-Collision-Attacks-on-SHA-512-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">New Collision Attacks on SHA-512 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Proxmox-VE-flaw-lets-container-console-users-run-commands-as-root-on-the-host-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Proxmox VE flaw lets container console users run commands as root on the host · 讨论</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%95%BF%E6%96%87-%E8%A7%82%E7%82%B9"><span class="nav-text">长文 &#x2F; 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Pulling-Up-the-Ladder-Locking-Down-the-Future-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Pulling Up the Ladder, Locking Down the Future · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Japan%E2%80%99s-word-of-the-year-is-%E2%80%98gyurareru%E2%80%99-a-term-for-losing-your-job-to-AI-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Japan’s word of the year is ‘gyurareru’, a term for losing your job to AI · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Ask-HN-What-is-your-favorite-deep-elegant-or-beautiful-explanation"><span class="nav-text">Ask HN: What is your favorite deep, elegant, or beautiful explanation?</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Filling-arbitrary-shapes-with-non-overlapping-procedural-floral-patterns-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Filling arbitrary shapes with non-overlapping procedural floral patterns · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#He-was-one-of-the-world%E2%80%99s-most-wanted-men-so-he-bought-a-west-African-country-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">He was one of the world’s most wanted men, so he bought a west African country · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#State-of-Obsidian-2026-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">State of Obsidian 2026 · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Meta-review-identifies-what-works-and-what-doesn%E2%80%99t-to-reduce-crime-and-violence-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">Meta-review identifies what works and what doesn’t, to reduce crime and violence · 讨论</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#New-stool-test-detects-90-of-colorectal-cancer-cases-%C2%B7-%E8%AE%A8%E8%AE%BA"><span class="nav-text">New stool test detects 90% of colorectal cancer cases · 讨论</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">wangdali2233</p>
+  <div class="site-description" itemprop="description">技术信息聚合 · 财经，每天更新</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">215</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">37</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://github.com/wangdali2233" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wangdali2233" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://wangdali2233.github.io/tech/2026/12/28">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="wangdali2233">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="每日信息">
+      <meta itemprop="description" content="技术信息聚合 · 财经，每天更新">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2026-12-28 · 技术信息聚合 | 每日信息">
+      <meta itemprop="description" content="今日 20 条 · 1 个源 · AI &#x2F; 模型、开源 &#x2F; 工具、基础设施">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2026-12-28 · 技术信息聚合
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-12-28 07:00  " itemprop="dateCreated datePublished" datetime="2026-12-28T07:00:00+08:00">2026-12-28 07:00</time>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">今日 20 条 · 1 个源 · AI / 模型、开源 / 工具、基础设施</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>本期收录 20 条，来自 1 个源，覆盖 12-27 07:00 → 12-28 07:00。</p>
+<h2 id="今日要点"><a href="#今日要点" class="headerlink" title="今日要点"></a>今日要点</h2><ol>
+<li><a target="_blank" rel="noopener" href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling Up the Ladder, Locking Down the Future</a></li>
+<li><a target="_blank" rel="noopener" href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a></li>
+<li><a target="_blank" rel="noopener" href="http://chunkofcoal.com/posts/gpu-json/">JSON Huang: an algorithm for parsing JSON on GPUs</a></li>
+</ol>
+<span id="more"></span>
+
+<h2 id="AI-模型"><a href="#AI-模型" class="headerlink" title="AI &#x2F; 模型"></a>AI &#x2F; 模型</h2><h3 id="JSON-Huang-an-algorithm-for-parsing-JSON-on-GPUs-·-讨论"><a href="#JSON-Huang-an-algorithm-for-parsing-JSON-on-GPUs-·-讨论" class="headerlink" title="JSON Huang: an algorithm for parsing JSON on GPUs · 讨论"></a><a target="_blank" rel="noopener" href="http://chunkofcoal.com/posts/gpu-json/">JSON Huang: an algorithm for parsing JSON on GPUs</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51075712">讨论</a></h3><p>416 分 · 82 条评论 · chunkofcoal.com · Hacker News</p>
+<p>介绍在 GPU 上解析 JSON 的算法，并计划与 simdjson 进行性能和能效对比。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="Nvidia’s-AI-chips-use-6–9-of-world-EUV-capacity-up-from-1-in-2023-·-讨论"><a href="#Nvidia’s-AI-chips-use-6–9-of-world-EUV-capacity-up-from-1-in-2023-·-讨论" class="headerlink" title="Nvidia’s AI chips use 6–9% of world EUV capacity, up from 1% in 2023 · 讨论"></a><a target="_blank" rel="noopener" href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Nvidia’s AI chips use 6–9% of world EUV capacity, up from 1% in 2023</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51073598">讨论</a></h3><p>332 分 · 261 条评论 · epoch.ai · Hacker News</p>
+<p>2026 年英伟达 AI 芯片占用全球 EUV 产能 6–9%，高于 2023 年的 1%，增幅主要来自 HBM。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="C-C-Faster-Than-Light-Compiler-·-讨论"><a href="#C-C-Faster-Than-Light-Compiler-·-讨论" class="headerlink" title="C&#x2F;C++: Faster Than Light Compiler · 讨论"></a><a target="_blank" rel="noopener" href="https://rysana.com/ftlc">C&#x2F;C++: Faster Than Light Compiler</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51066178">讨论</a></h3><p>212 分 · 174 条评论 · rysana.com · Hacker News</p>
+<p>FTLC 是面向 x86-64、arm64 和 WebAssembly 的 C&#x2F;C++ 编译器，声称构建更快、程序运行更快且体积更小。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="Dedicated-Cryptanalysis-Safeguards-for-Gemini-·-讨论"><a href="#Dedicated-Cryptanalysis-Safeguards-for-Gemini-·-讨论" class="headerlink" title="Dedicated Cryptanalysis Safeguards for Gemini · 讨论"></a><a target="_blank" rel="noopener" href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Dedicated Cryptanalysis Safeguards for Gemini</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51074534">讨论</a></h3><p>166 分 · 187 条评论 · deepmind.google · Hacker News</p>
+<p>正文为乱码，无法提取事实。</p>
+<p><code>#ai</code> <code>#security</code></p>
+<h3 id="Is-buffer-overflow-detection-already-clean-in-Qwen3-32B-·-讨论"><a href="#Is-buffer-overflow-detection-already-clean-in-Qwen3-32B-·-讨论" class="headerlink" title="Is buffer overflow detection already clean in Qwen3-32B? · 讨论"></a><a target="_blank" rel="noopener" href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b">Is buffer overflow detection already clean in Qwen3-32B?</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51066798">讨论</a></h3><p>195 分 · 44 条评论 · lesswrong.com · Hacker News</p>
+<p>正文仅为“x”，无可提取事实。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h3 id="Intel-GPU-D270-Software-Ready-for-Evolving-AI-Models-·-讨论"><a href="#Intel-GPU-D270-Software-Ready-for-Evolving-AI-Models-·-讨论" class="headerlink" title="Intel GPU D270: Software Ready for Evolving AI Models · 讨论"></a><a target="_blank" rel="noopener" href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html">Intel GPU D270: Software Ready for Evolving AI Models</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51070459">讨论</a></h3><p>139 分 · 68 条评论 · intel.com · Hacker News</p>
+<p>英伟达 GPU D270 配套软件栈旨在支持不断演进的 AI 模型，平衡内存、算计、能效与开发者工作流。</p>
+<p><code>#ai</code> <code>#llm</code></p>
+<h2 id="开源-工具"><a href="#开源-工具" class="headerlink" title="开源 &#x2F; 工具"></a>开源 &#x2F; 工具</h2><h3 id="Asahi-Linux-Progress-Linux-7-4-·-讨论"><a href="#Asahi-Linux-Progress-Linux-7-4-·-讨论" class="headerlink" title="Asahi Linux Progress Linux 7.4 · 讨论"></a><a target="_blank" rel="noopener" href="https://asahilinux.org/2026/12/progress-report-7-4/">Asahi Linux Progress Linux 7.4</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51072336">讨论</a></h3><p>436 分 · 179 条评论 · asahilinux.org · Hacker News</p>
+<p>Asahi Linux 发布 Linux 7.4 进度报告，涉及 M 系列芯片的设备树、CPU 频控及音频驱动等工作。</p>
+<p><code>#oss</code> <code>#linux</code></p>
+<h3 id="Tinyapps-org-catalog-of"><a href="#Tinyapps-org-catalog-of" class="headerlink" title="Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac · 讨论"></a><a target="_blank" rel="noopener" href="https://tinyapps.org/">Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51073734">讨论</a></h3><p>300 分 · 56 条评论 · tinyapps.org · Hacker News</p>
+<p>tinyapps.org 是一个主要面向 Windows 的小型精品软件目录，现也作为技术博客和文档库运营。</p>
+<p><code>#oss</code> <code>#release</code></p>
+<h3 id="Dav1d-1-6-0-Concorde-·-讨论"><a href="#Dav1d-1-6-0-Concorde-·-讨论" class="headerlink" title="Dav1d 1.6.0 Concorde · 讨论"></a><a target="_blank" rel="noopener" href="https://jbkempf.com/blog/2026/dav1d-1.6.0/">Dav1d 1.6.0 Concorde</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51071146">讨论</a></h3><p>255 分 · 51 条评论 · jbkempf.com · Hacker News</p>
+<p>VideoLAN 发布 AV1 解码器 dav1d 1.6.0，主要改进多线程架构，提升解码性能。</p>
+<p><code>#oss</code> <code>#release</code></p>
+<h3 id="Windows-3-1-source-code-leaked-·-讨论"><a href="#Windows-3-1-source-code-leaked-·-讨论" class="headerlink" title="Windows 3.1 source code leaked · 讨论"></a><a target="_blank" rel="noopener" href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">Windows 3.1 source code leaked</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51075782">讨论</a></h3><p>134 分 · 28 条评论 · osnews.com · Hacker News</p>
+<p>Windows 3.1 源代码泄露。</p>
+<p><code>#oss</code> <code>#release</code></p>
+<h2 id="基础设施"><a href="#基础设施" class="headerlink" title="基础设施"></a>基础设施</h2><h3 id="New-Collision-Attacks-on-SHA-512-·-讨论"><a href="#New-Collision-Attacks-on-SHA-512-·-讨论" class="headerlink" title="New Collision Attacks on SHA-512 · 讨论"></a><a target="_blank" rel="noopener" href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51072633">讨论</a></h3><p>524 分 · 165 条评论 · eprint.iacr.org · Hacker News</p>
+<p>发现针对 SHA-512 的新碰撞攻击。</p>
+<p><code>#security</code></p>
+<h3 id="Proxmox-VE-flaw-lets-container-console-users-run-commands-as-root-on-the-host-·-讨论"><a href="#Proxmox-VE-flaw-lets-container-console-users-run-commands-as-root-on-the-host-·-讨论" class="headerlink" title="Proxmox VE flaw lets container console users run commands as root on the host · 讨论"></a><a target="_blank" rel="noopener" href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE flaw lets container console users run commands as root on the host</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51063954">讨论</a></h3><p>215 分 · 100 条评论 · stepsecurity.io · Hacker News</p>
+<p>Proxmox VE 控制台存在整数溢出漏洞，容器控制台用户可借此在宿主机以 root 权限执行命令。</p>
+<p><code>#security</code> <code>#infra</code></p>
+<h2 id="长文-观点"><a href="#长文-观点" class="headerlink" title="长文 &#x2F; 观点"></a>长文 &#x2F; 观点</h2><h3 id="Pulling-Up-the-Ladder-Locking-Down-the-Future-·-讨论"><a href="#Pulling-Up-the-Ladder-Locking-Down-the-Future-·-讨论" class="headerlink" title="Pulling Up the Ladder, Locking Down the Future · 讨论"></a><a target="_blank" rel="noopener" href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling Up the Ladder, Locking Down the Future</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51074546">讨论</a></h3><p>828 分 · 391 条评论 · joshstrange.com · Hacker News</p>
+<p>作者认为 AI 正在改变技术作为平等竞争工具的本质，可能阻止个人通过学习复制大公司技术。</p>
+<p><code>#essay</code></p>
+<h3 id="Japan’s-word-of-the-year-is-‘gyurareru’-a-term-for-losing-your-job-to-AI-·-讨论"><a href="#Japan’s-word-of-the-year-is-‘gyurareru’-a-term-for-losing-your-job-to-AI-·-讨论" class="headerlink" title="Japan’s word of the year is ‘gyurareru’, a term for losing your job to AI · 讨论"></a><a target="_blank" rel="noopener" href="https://www.nippon.com/en/articles/-/58275">Japan’s word of the year is ‘gyurareru’, a term for losing your job to AI</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51072023">讨论</a></h3><p>488 分 · 246 条评论 · nippon.com · Hacker News</p>
+<p>日本词典出版社将描述“被 AI 取代工作”的词汇 gyurareru 选为 2026 年年度词汇。</p>
+<p><code>#essay</code></p>
+<h3 id="Ask-HN-What-is-your-favorite-deep-elegant-or-beautiful-explanation"><a href="#Ask-HN-What-is-your-favorite-deep-elegant-or-beautiful-explanation" class="headerlink" title="Ask HN: What is your favorite deep, elegant, or beautiful explanation?"></a><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51073273">Ask HN: What is your favorite deep, elegant, or beautiful explanation?</a></h3><p>344 分 · 362 条评论 · news.ycombinator.com · Hacker News</p>
+<p>HN 用户分享自己认为深刻、优雅或优美的学科解释，并讨论其带来的认知改变。</p>
+<p><code>#essay</code></p>
+<h3 id="Filling-arbitrary-shapes-with-non-overlapping-procedural-floral-patterns-·-讨论"><a href="#Filling-arbitrary-shapes-with-non-overlapping-procedural-floral-patterns-·-讨论" class="headerlink" title="Filling arbitrary shapes with non-overlapping procedural floral patterns · 讨论"></a><a target="_blank" rel="noopener" href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Filling arbitrary shapes with non-overlapping procedural floral patterns</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51065904">讨论</a></h3><p>580 分 · 45 条评论 · media.mit.edu · Hacker News</p>
+<p>提出一种在任意形状内填充互锁程序生成花卉图案的新算法，可用于排版。</p>
+<p><code>#essay</code></p>
+<h3 id="He-was-one-of-the-world’s-most-wanted-men-so-he-bought-a-west-African-country-·-讨论"><a href="#He-was-one-of-the-world’s-most-wanted-men-so-he-bought-a-west-African-country-·-讨论" class="headerlink" title="He was one of the world’s most wanted men, so he bought a west African country · 讨论"></a><a target="_blank" rel="noopener" href="https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country">He was one of the world’s most wanted men, so he bought a west African country</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51072509">讨论</a></h3><p>280 分 · 139 条评论 · pulitzercenter.org · Hacker News</p>
+<p>讲述一名通缉犯如何通过伪装成土耳其投资者，在塞拉利昂建立毒品贩运据点。</p>
+<p><code>#essay</code></p>
+<h3 id="State-of-Obsidian-2026-·-讨论"><a href="#State-of-Obsidian-2026-·-讨论" class="headerlink" title="State of Obsidian 2026 · 讨论"></a><a target="_blank" rel="noopener" href="https://obsidian.md/2026/">State of Obsidian 2026</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51067212">讨论</a></h3><p>251 分 · 170 条评论 · obsidian.md · Hacker News</p>
+<p>3785 人参与的 Obsidian 2026 使用状况调查，展示了平台、同步、语言和使用时长等分布。</p>
+<p><code>#essay</code></p>
+<h3 id="Meta-review-identifies-what-works-and-what-doesn’t-to-reduce-crime-and-violence-·-讨论"><a href="#Meta-review-identifies-what-works-and-what-doesn’t-to-reduce-crime-and-violence-·-讨论" class="headerlink" title="Meta-review identifies what works and what doesn’t, to reduce crime and violence · 讨论"></a><a target="_blank" rel="noopener" href="https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and">Meta-review identifies what works and what doesn’t, to reduce crime and violence</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51070087">讨论</a></h3><p>219 分 · 429 条评论 · bsos.umd.edu · Hacker News</p>
+<p>一项涵盖 169 篇系统评述的荟萃分析确定了 11 种减少犯罪和暴力的有效策略，单纯惩罚无效。</p>
+<p><code>#essay</code></p>
+<h3 id="New-stool-test-detects-90-of-colorectal-cancer-cases-·-讨论"><a href="#New-stool-test-detects-90-of-colorectal-cancer-cases-·-讨论" class="headerlink" title="New stool test detects 90% of colorectal cancer cases · 讨论"></a><a target="_blank" rel="noopener" href="https://www.sciencedaily.com/releases/2026/12/261220230524.htm">New stool test detects 90% of colorectal cancer cases</a> · <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=51076855">讨论</a></h3><p>210 分 · 79 条评论 · sciencedaily.com · Hacker News</p>
+<p>日内瓦大学利用机器学习分析粪便细菌，开发出能检出 90% 结直肠癌的新粪便检测方法。</p>
+<p><code>#essay</code></p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/ai/" rel="tag"># ai</a>
+              <a href="/tags/security/" rel="tag"># security</a>
+              <a href="/tags/infra/" rel="tag"># infra</a>
+              <a href="/tags/oss/" rel="tag"># oss</a>
+              <a href="/tags/llm/" rel="tag"># llm</a>
+              <a href="/tags/release/" rel="tag"># release</a>
+              <a href="/tags/essay/" rel="tag"># essay</a>
+              <a href="/tags/linux/" rel="tag"># linux</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/28-morning" rel="prev" title="2026-12-28 · 财经早报">
+                  <i class="fa fa-angle-left"></i> 2026-12-28 · 财经早报
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/finance/2026/12/28-evening" rel="next" title="2026-12-28 · 财经晚报">
+                  2026-12-28 · 财经晚报 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 2026 – 
+    <span itemprop="copyrightYear">2027</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">内容版权归原作者，此处仅聚合标题与链接</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
